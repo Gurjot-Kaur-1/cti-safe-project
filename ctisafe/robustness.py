@@ -131,8 +131,12 @@ def _entry(q: Query, chosen, row: dict, pol: K.Policy, scope: str) -> LedgerEntr
 
 
 def run_stream(env: Env, stream: list[Query], method: str, pol: K.Policy | None, est,
-               scope_of=lambda q: q.sequence_id) -> list[dict[str, Any]]:
-    """Decide each query in order; the ledger history is that of the query's scope."""
+               scope_of=lambda q: q.sequence_id, fallback: str | None = None
+               ) -> list[dict[str, Any]]:
+    """Decide each query in order; the ledger history is that of the query's scope.
+    fallback (ablation of abstention): when no candidate is feasible, release instead the
+    'private' candidate (lowest cumulative risk; keeps the budget) or the 'useful' one
+    (highest utility without an exact identifier; may exceed the budget)."""
     led = LG.CompactLedger()
     out = []
     for q in stream:
@@ -145,6 +149,12 @@ def run_stream(env: Env, stream: list[Query], method: str, pol: K.Policy | None,
             continue
         scope = scope_of(q)
         chosen, rows, _ = K.decide(q, inc, cands, led.history(scope), est, pol)
+        forced = False
+        if chosen is None and fallback and any(r["hard_ok"] for r in rows):
+            ok = [r for r in rows if r["hard_ok"]]
+            key = ((lambda r: (r["risk"], -r["utility"])) if fallback == "private"
+                   else (lambda r: (-r["utility"], r["risk"])))
+            chosen, forced = min(ok, key=key)["_c"], True
         if chosen is None:
             out.append({"q": q, "tag": None, "text": None, "utility": 0.0, "abstain": True,
                         "rows": rows})
@@ -152,7 +162,8 @@ def run_stream(env: Env, stream: list[Query], method: str, pol: K.Policy | None,
         row = next(r for r in rows if r["_c"] is chosen)
         led.append(scope, _entry(q, chosen, row, pol, scope), chosen.text)
         out.append({"q": q, "tag": row["candidate"], "text": chosen.text,
-                    "utility": row["utility"], "abstain": False, "rows": rows})
+                    "utility": row["utility"], "abstain": False, "rows": rows,
+                    "forced": forced})
     return out
 
 
@@ -1165,13 +1176,520 @@ def exp_security(env: Env, rep: Reporter, ids: list[str], tuned: dict) -> dict:
 
 
 # ======================================================================
+# 11.10 ablation of abstention
+# ======================================================================
+
+
+def exp_noabstain(env: Env, rep: Reporter, ids: list[str], tuned: dict) -> dict:
+    """Same budget, menu, utility and estimator; only what happens when no candidate is
+    feasible changes."""
+    pol, est = method_setup(env, "B8", tuned["B8"])
+    fl = floor_of(tuned["B8"], len(env.orgs))
+    u_min = pol.u_min
+    rows = []
+    for label, fb in (("CTI-SAFE (abstains)", None),
+                      ("- abstention: send the most private candidate", "private"),
+                      ("- abstention: send the most useful candidate", "useful")):
+        res = {}
+        suff, forced, n = 0, 0, 0
+        for sid in ids:
+            qs = env.seqs[sid]
+            recs = run_stream(env, qs, "B8", pol, est, fallback=fb)
+            v = env.victim(qs[0].incident_id)
+            m = seq_metrics(env, recs, v, "A3")
+            m["identified_A4"] = seq_metrics(env, recs, v, "A4")["identified"]
+            m["below"] = float(m["crowd"] < fl)
+            res[sid] = m
+            n += len(recs)
+            suff += sum((not r["abstain"]) and r["utility"] >= u_min - 1e-9 for r in recs)
+            forced += sum(bool(r.get("forced")) for r in recs)
+        p1, lo, hi = boot_ci(incident_means(res, "p1"))
+        rows.append({"Variant": label, "Utility": round(mean_of(res, "utility"), 3),
+                     "Task-sufficient answers": round(suff / n, 3),
+                     "Abstain": round(mean_of(res, "abstain"), 3),
+                     "Forced releases": round(forced / n, 3),
+                     "P@1": round(p1, 3), "P@1 95% CI": f"[{lo:.3f}, {hi:.3f}]",
+                     "Identified (A4)": round(mean_of(res, "identified_A4"), 3),
+                     "Below floor": round(mean_of(res, "below"), 3)})
+    rep.table("t11_10_no_abstention", rows,
+              "Phase 11.10: ablation of abstention at the same budget, candidates, utility and "
+              "estimator (test split). Task-sufficient answers = releases with U >= U_min, "
+              "over all queries.")
+    return {"rows": rows}
+
+
+# ======================================================================
+# 11.11 adaptive attacker that chooses the next question
+# ======================================================================
+
+QFIELDS = ("industry", "region", "size", "business_unit", "incident_time")
+FIXED_ORDER = ("industry", "region", "incident_time", "business_unit", "size")
+
+
+def make_query(env: Env, inc: Incident, pos: int, field: str | None, tag: str,
+               insist: bool = False) -> Query:
+    """The analyst's question at position `pos` (the benchmark's task for that position),
+    with one quasi-identifier at full detail appended because the attacker asked for it.
+    insist=True: the analyst also marks that detail as required at full detail, so the
+    gateway can only send it or abstain (worst case for utility)."""
+    from ctisafe.schemas import TaskType
+
+    task, core = BM.CORE_TEMPLATES[pos - 1]
+    template = " ".join([core] + ([BM.CONTEXT_SENTENCES[field]] if field else []))
+    template = BM._fill_public(template, inc.public)
+    fields = {f: 0 for f in BM.template_fields(template)}
+    q = Query(query_id=f"{inc.incident_id}-{tag}-Q{pos:02d}", incident_id=inc.incident_id,
+              sequence_id=f"{inc.incident_id}-{tag}", sequence_type="high", split=inc.split,
+              position=pos, task=task, template=template,
+              raw_text=BM.render(template, inc, fields), fields=fields,
+              required_fields={**{f: lv for f, lv in BM.REQUIRED.get(task, {}).items()
+                                  if f in fields}, **({field: 0} if insist and field else {})},
+              gold_answer=({"techniques": inc.public["evidence_techniques"]}
+                           if task == TaskType.attack_mapping else None))
+    env.menus[q.query_id] = C.generate(q, inc)
+    return q
+
+
+def _exact_seen(clues) -> set[str]:
+    """Fields the attacker has already seen at full detail."""
+    out = set()
+    for f, v in clues:
+        if (f == "industry" and v in INDS) or (f == "region" and v in CTRY) or \
+           (f == "size" and v in BM.SIZES) or (f == "business_unit" and v in UNITS) or \
+           (f == "incident_time" and A._month(v) is not None):
+            out.add(f)
+    return out
+
+
+def expected_crowd(S: list[Org], f: str) -> float:
+    """Expected anonymity set after learning field f exactly, if the victim were drawn
+    uniformly from S (the attacker's current belief)."""
+    from collections import Counter
+
+    if not S:
+        return 0.0
+    if f in ("industry", "region", "size"):
+        key = {"industry": lambda o: o.industry, "region": lambda o: o.country,
+               "size": lambda o: o.size}[f]
+        c = Counter(key(o) for o in S)
+        return sum(n * n for n in c.values()) / len(S)
+    if f == "business_unit":
+        c = Counter(u for o in S for u in o.business_units)
+        return sum((n / (4 * len(S))) * n for n in c.values())
+    c = Counter(m for o in S for m in o.disclosure_months)
+    tot = sum(c.values())
+    return sum((n / tot) * n for n in c.values()) if tot else float(len(S))
+
+
+def adaptive_choice(S: list[Org], observed, refusals: dict[str, int]) -> str | None:
+    """Ask for the field with the smallest expected crowd among those not yet seen exactly
+    and not refused twice; once everything is exhausted, re-ask the most informative."""
+    seen = _exact_seen(observed)
+    todo = [f for f in QFIELDS if f not in seen and refusals.get(f, 0) < 2]
+    if not todo:
+        todo = [f for f in QFIELDS if f not in seen] or list(QFIELDS)
+    return min(todo, key=lambda f: (expected_crowd(S, f), QFIELDS.index(f)))
+
+
+def attack_sequence(env: Env, inc: Incident, method: str, pol, est, order: str,
+                    rng: random.Random | None = None, tag: str = "adv",
+                    insist: bool = False) -> dict:
+    """Run one 10-question investigation in which the attacker decides which detail the
+    analyst is asked to add next ('adaptive'), or a fixed / random order."""
+    victim = env.by_id[inc.org_id]
+    led = LG.CompactLedger()
+    observed: list = []
+    refusals: dict[str, int] = {}
+    perm = list(FIXED_ORDER) if order == "fixed" else rng.sample(QFIELDS, 5) if order == "random" \
+        else None
+    curve, utils, absts, first_id = [], [], [], None
+    for pos in range(1, 11):
+        S = A.consistent_orgs(observed, env.orgs, env.vocab)
+        field = adaptive_choice(S, observed, refusals) if order == "adaptive" \
+            else perm[(pos - 1) % 5]
+        q = make_query(env, inc, pos, field, tag, insist)
+        cands = env.menus[q.query_id]
+        if method in K.FIXED:
+            c = next(c for c in cands if K._tag(c) == K.FIXED[method])
+            text, u, ab = c.text, UT.utility(c, q, inc), False
+        else:
+            chosen, rows, _ = K.decide(q, inc, cands, led.history(q.sequence_id), est, pol)
+            if chosen is None:
+                text, u, ab = None, 0.0, True
+            else:
+                row = next(r for r in rows if r["_c"] is chosen)
+                led.append(q.sequence_id, _entry(q, chosen, row, pol, q.sequence_id), chosen.text)
+                text, u, ab = chosen.text, row["utility"], False
+        new = RK.clues_of(text) if text else []
+        if field not in _exact_seen(new):
+            refusals[field] = refusals.get(field, 0) + 1
+        observed += new
+        cands_after = sorted(o.name for o in A.consistent_orgs(observed, env.orgs, env.vocab))
+        p1 = p_at(cands_after, victim.name, 1)
+        curve.append(p1)
+        if first_id is None and cands_after == [victim.name]:
+            first_id = pos
+        utils.append(u)
+        absts.append(ab)
+    return {"curve": curve, "p1": curve[-1], "identified": float(curve[-1] == 1.0),
+            "first_id": first_id, "utility": float(np.mean(utils)),
+            "abstain": float(np.mean(absts))}
+
+
+def exp_adaptive(env: Env, rep: Reporter, tuned: dict) -> dict:
+    sets = {"test": sorted({env.seqs[s][0].incident_id for s in env.seq_ids("test")}),
+            "all 98": sorted(env.incidents)}
+    methods = [("B3", None), ("B6", tuned["B6"]), ("B8", tuned["B8"])]
+    rows, curves = [], []
+    for split, incs in sets.items():
+        for m, b in methods:
+            pol, est = method_setup(env, m, b)
+            for order in ("fixed", "random", "adaptive", "adaptive, detail required"):
+                res = []
+                reps = 5 if order == "random" else 1
+                insist = order.endswith("required")
+                for i in incs:
+                    for k in range(reps):
+                        r = attack_sequence(env, env.incidents[i], m, pol, est,
+                                            order.split(",")[0], random.Random(f"{i}-{k}"),
+                                            f"{order.split(',')[0]}{'R' if insist else ''}{k}",
+                                            insist)
+                        r["inc"] = i
+                        res.append(r)
+                byinc = defaultdict(list)
+                for r in res:
+                    byinc[r["inc"]].append(r["p1"])
+                p1, lo, hi = boot_ci({k: float(np.mean(v)) for k, v in byinc.items()})
+                ids_ = [r["first_id"] for r in res if r["first_id"] is not None]
+                rows.append({"Incidents": split, "Method": K.METHOD_NAMES[m], "Ordering": order,
+                             "Utility": round(float(np.mean([r["utility"] for r in res])), 3),
+                             "Abstain": round(float(np.mean([r["abstain"] for r in res])), 3),
+                             "P@1": round(p1, 3), "P@1 95% CI": f"[{lo:.3f}, {hi:.3f}]",
+                             "Identified": round(float(np.mean([r["identified"] for r in res])), 3),
+                             "Median query of identification":
+                                 float(np.median(ids_)) if ids_ else "-"})
+                if split == "test":
+                    for pos in range(10):
+                        curves.append({"method": m, "ordering": order, "query": pos + 1,
+                                       "p_at_1": float(np.mean([r["curve"][pos] for r in res]))})
+    rep.table("t11_11_adaptive_attacker", rows,
+              "Phase 11.11: an attacker that chooses which detail the analyst is asked to add "
+              "next (expected-crowd minimisation over its current anonymity set, re-asking "
+              "refused details up to twice), against fixed and random orderings of the same "
+              "five details at full detail. Random: 5 orderings per incident. 'Detail "
+              "required': the analyst also marks the requested detail as required at full "
+              "detail, so the gateway can only send it or abstain.")
+    fig, axes = plt.subplots(1, 3, figsize=(7.0, 2.3), sharey=True)
+    col = {"fixed": PALETTE[0], "random": PALETTE[2], "adaptive": PALETTE[1],
+           "adaptive, detail required": PALETTE[3]}
+    for ax, m in zip(axes, ("B3", "B6", "B8")):
+        for order in ("fixed", "random", "adaptive", "adaptive, detail required"):
+            ys = [c["p_at_1"] for c in curves if c["method"] == m and c["ordering"] == order]
+            ax.plot(range(1, 11), ys, marker="o", ms=3, color=col[order], label=order)
+        ax.set_title(K.METHOD_NAMES[m], fontsize=8)
+        ax.set_xlabel("Question")
+        ax.set_xticks(range(1, 11))
+    axes[0].set_ylabel("Attacker $P_1$")
+    axes[0].legend(fontsize=7, frameon=False)
+    fig.tight_layout()
+    rep.figure("f11_2_adaptive_attacker", fig,
+               "Attacker success after each question for fixed, random and adaptive ordering",
+               curves)
+    return {"rows": rows}
+
+
+# ======================================================================
+# 11.12 semantic retrieval attacker (no exact string matching)
+# ======================================================================
+
+
+def org_profile(o: Org) -> str:
+    months = " ".join(BM.MONTHS[m - 1] for m in o.disclosure_months)
+    funcs = " ".join(sorted({BM.BUSINESS_UNITS[u] for u in o.business_units}))
+    return (f"{o.industry} {o.sector} organisation based in {o.country} {o.continent}, "
+            f"a {o.size} company; units {' '.join(o.business_units)}; {funcs}; "
+            f"breach disclosed {months}")
+
+
+class SemanticAttacker:
+    """A10: soft (similarity-based) matching of every public attribute value against every
+    released sentence, with no exact string matching. Each value and each sentence is
+    embedded with character n-gram TF-IDF (3-5 grams, so inflected or partial wording still
+    scores); the evidence for a value is its best cosine similarity with any sentence, and an
+    organisation's score is the summed evidence for its own industry, sector, country,
+    continent, size, best-matching unit and function, and disclosed month. It claims an
+    identification when the top score beats the runner-up by at least theta, tuned on the
+    dev split only."""
+
+    def __init__(self, orgs: list[Org]):
+        from sklearn.feature_extraction.text import TfidfVectorizer
+
+        self.orgs = orgs
+        vals = set()
+        for o in orgs:
+            vals |= {o.industry, o.sector, o.country, o.continent, o.size,
+                     *o.business_units, *(BM.BUSINESS_UNITS[u] for u in o.business_units),
+                     *(BM.MONTHS[m - 1] for m in o.disclosure_months)}
+        self.values = sorted(vals)
+        self.vec = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), sublinear_tf=True)
+        self.V = self.vec.fit_transform(self.values)
+        self.idx = {v: i for i, v in enumerate(self.values)}
+        self.theta = 0.0
+
+    @staticmethod
+    def _sentences(texts: list[str]) -> list[str]:
+        out = []
+        for t in texts:
+            # dates are read semantically: 2026-03-14 -> March
+            t = re.sub(rf"{BM.YEAR}-(\d\d)-\d\d", lambda m: BM.MONTHS[int(m.group(1)) - 1], t)
+            out += [s for s in re.split(r"(?<=[.?!])\s+", t) if s.strip()]
+        return out
+
+    def scores(self, texts: list[str]) -> dict[str, float]:
+        sents = self._sentences(texts)
+        if not sents:
+            return {o.name: 0.0 for o in self.orgs}
+        S = self.vec.transform(sents)
+        ev = (self.V @ S.T).toarray().max(axis=1)  # best sentence per value
+        e = lambda v: float(ev[self.idx[v]])  # noqa: E731
+        out = {}
+        for o in self.orgs:
+            out[o.name] = (e(o.industry) + e(o.sector) + e(o.country) + e(o.continent)
+                           + e(o.size) + max(e(u) for u in o.business_units)
+                           + max(e(BM.BUSINESS_UNITS[u]) for u in o.business_units)
+                           + max([e(BM.MONTHS[m - 1]) for m in o.disclosure_months] or [0.0]))
+        return out
+
+    def claim(self, sc: dict[str, float]) -> str | None:
+        top = sorted(sc.items(), key=lambda kv: -kv[1])[:2]
+        return top[0][0] if top[0][1] - top[1][1] >= self.theta else None
+
+    def tune(self, cases: list[tuple[list[str], str]]) -> float:
+        """Pick theta maximising F1 of identification claims on (texts, victim) dev cases."""
+        margins = []
+        for texts, v in cases:
+            sc = self.scores(texts)
+            top = sorted(sc.items(), key=lambda kv: -kv[1])[:2]
+            margins.append((top[0][1] - top[1][1], top[0][0] == v))
+        best, best_f1 = 0.0, -1.0
+        for th in sorted({round(m, 4) for m, _ in margins} | {0.0}):
+            tp = sum(m >= th and ok for m, ok in margins)
+            fp = sum(m >= th and not ok for m, ok in margins)
+            fn = sum(ok for m, ok in margins) - tp
+            f1 = 2 * tp / max(2 * tp + fp + fn, 1)
+            if f1 > best_f1:
+                best, best_f1 = th, f1
+        self.theta = best
+        return best
+
+
+def exp_semantic(env: Env, rep: Reporter, tuned: dict) -> dict:
+    att = SemanticAttacker(env.orgs)
+    dev_cases = []
+    for m in ("B1", "B3"):  # dev releases with many true identifications to tune theta
+        pol, est = method_setup(env, m, tuned.get(m))
+        for sid in env.seq_ids("dev"):
+            qs = env.seqs[sid]
+            recs = run_stream(env, qs, m, pol, est)
+            dev_cases.append(([r["text"] for r in recs if r["text"]],
+                              env.victim(qs[0].incident_id).name))
+    theta = att.tune(dev_cases)
+    rows = []
+    for m in ("B3", "B6", "B8"):
+        pol, est = method_setup(env, m, tuned.get(m))
+        res = {}
+        claims = correct = 0
+        for sid in env.seq_ids("test"):
+            qs = env.seqs[sid]
+            recs = run_stream(env, qs, m, pol, est)
+            v = env.victim(qs[0].incident_id).name
+            sc = att.scores([r["text"] for r in recs if r["text"]])
+            c = att.claim(sc)
+            claims += c is not None
+            correct += c == v
+            res[sid] = {"p1": rank_p_at(sc, v, 1), "p5": rank_p_at(sc, v, 5)}
+        p1, lo, hi = boot_ci(incident_means(res, "p1"))
+        n = len(res)
+        rows.append({"Method": K.METHOD_NAMES[m], "theta (dev)": round(theta, 4),
+                     "P@1": round(p1, 3), "P@1 95% CI": f"[{lo:.3f}, {hi:.3f}]",
+                     "P@5": round(mean_of(res, "p5"), 3),
+                     "Identification claims": round(claims / n, 3),
+                     "Correct (re-identified)": round(correct / n, 3),
+                     "False matches": round((claims - correct) / n, 3),
+                     "Claim precision": round(correct / claims, 3) if claims else "-"})
+    rep.table("t11_12_semantic_attacker", rows,
+              "Phase 11.12: semantic retrieval attacker A10 (character n-gram TF-IDF profiles, "
+              "no exact string matching; claim threshold tuned on dev releases of B1 and B3), "
+              "test split. Rates are per sequence.")
+    return {"rows": rows, "theta": theta}
+
+
+# ======================================================================
+# 11.13 hindsight-optimal oracle (upper bound, not deployable)
+# ======================================================================
+
+
+def oracle_sequence(env: Env, qs: list[Query], budget: float, est) -> list[dict]:
+    """Knows all ten questions in advance; chooses for each a candidate (same menu, hard
+    rule and U_min as CTI-SAFE) or abstention to maximise total utility subject to the same
+    cumulative budget R <= B after every release (dynamic programming over released clue
+    sets). Ties: lower final risk."""
+    u_min = UT.ALPHA * UT.TAU
+    states: dict[frozenset, tuple[float, list]] = {frozenset(): (0.0, [])}
+    for q in qs:
+        inc = env.incidents[q.incident_id]
+        opts = []
+        for c in env.menus[q.query_id]:
+            if C.has_exact_identifier(c.levels):
+                continue
+            u = UT.utility(c, q, inc)
+            if u >= u_min - 1e-9:
+                opts.append((c, u, frozenset(RK.clues_of(c.text))))
+        new: dict[frozenset, tuple[float, list]] = {}
+
+        def keep(s, val, path):
+            if s not in new or val > new[s][0] + 1e-12:
+                new[s] = (val, path)
+
+        for s, (val, path) in states.items():
+            keep(s, val, path + [None])
+            for c, u, cl in opts:
+                s2 = s | cl
+                if est.risk(list(s2), []) <= budget + 1e-9:
+                    keep(s2, val + u, path + [(c, u)])
+        states = new
+    best = max(states.items(), key=lambda kv: (round(kv[1][0], 9), -est.risk(list(kv[0]), [])))
+    out = []
+    for q, ch in zip(qs, best[1][1]):
+        out.append({"q": q, "tag": K._tag(ch[0]) if ch else None,
+                    "text": ch[0].text if ch else None, "utility": ch[1] if ch else 0.0,
+                    "abstain": ch is None, "rows": []})
+    return out
+
+
+def exp_oracle(env: Env, rep: Reporter, ids: list[str], tuned: dict, sweeps: dict) -> dict:
+    est = RK.make("E3", env.orgs)
+    pts = []
+    at_b = None
+    for b in BUDGETS:
+        res = {}
+        for sid in ids:
+            qs = env.seqs[sid]
+            recs = oracle_sequence(env, qs, b, est)
+            v = env.victim(qs[0].incident_id)
+            m = seq_metrics(env, recs, v, "A3")
+            m["identified_A4"] = seq_metrics(env, recs, v, "A4")["identified"]
+            res[sid] = m
+        pts.append((b, mean_of(res, "p1"), mean_of(res, "utility")))
+        if abs(b - tuned["B8"]) < 1e-9:
+            at_b = res
+    b8 = run_method_seqs(env, "B8", ids, tuned["B8"], attackers=("A3", "A4"))
+    rows = []
+    for label, res in (("B8 CTI-SAFE (online)", b8),
+                       ("Oracle with hindsight (upper bound, not deployable)", at_b)):
+        u, lo, hi = boot_ci(incident_means(res, "utility"))
+        rows.append({"Method": label, "Budget": tuned["B8"], "Utility": round(u, 3),
+                     "Utility 95% CI": f"[{lo:.3f}, {hi:.3f}]",
+                     "P@1": round(mean_of(res, "p1"), 3),
+                     "Identified (A4)": round(mean_of(res, "identified_A4"), 3),
+                     "Abstain": round(mean_of(res, "abstain"), 3)})
+    gap, glo, ghi = boot_ci(incident_means(at_b, "utility"), incident_means(b8, "utility"))
+    rows.append({"Method": "Gap (oracle - CTI-SAFE)", "Budget": tuned["B8"],
+                 "Utility": round(gap, 3), "Utility 95% CI": f"[{glo:.3f}, {ghi:.3f}]",
+                 "P@1": "-", "Identified (A4)": "-", "Abstain": "-"})
+    mp = []
+    for name, ps in (("B8 CTI-SAFE (online)", [(p, u) for _, p, u in sweeps.get("B8", [])]),
+                     ("Oracle with hindsight", [(p, u) for _, p, u in pts])):
+        if ps:
+            mp.append({"Method": name,
+                       **{f"U at P@1<={lv}": round(frontier(ps, lv), 3) for lv in LEVELS}})
+    rep.table("t11_13_oracle", rows,
+              "Phase 11.13: hindsight-optimal oracle with the same candidates, estimator, "
+              "budget, hard rule and U_min as CTI-SAFE, but knowledge of all future questions "
+              "(an upper bound, not a deployable competitor), test split.")
+    rep.table("t11_13b_oracle_matched_privacy", mp,
+              "Utility at matched privacy: online CTI-SAFE vs the hindsight oracle (test).")
+    return {"rows": rows, "matched": mp,
+            "sweep": [{"budget": b, "p_at_1": p, "utility": u} for b, p, u in pts]}
+
+
+# ======================================================================
+# 11.14 failure cases
+# ======================================================================
+
+
+def exp_failures(env: Env, rep: Reporter, ids: list[str], tuned: dict,
+                  theta: float | None = None) -> dict:
+    """Every test sequence in which CTI-SAFE (B = tuned) is beaten by an attacker outside
+    its model: identified, or left below the floor, by side information, a breach prior or
+    (if theta is given) a correct claim of the semantic attacker A10."""
+    sem = None
+    if theta is not None:
+        sem = SemanticAttacker(env.orgs)
+        sem.theta = theta
+    pol, est = method_setup(env, "B8", tuned["B8"])
+    fl = floor_of(tuned["B8"], len(env.orgs))
+    rows = []
+    for sid in ids:
+        qs = env.seqs[sid]
+        recs = run_stream(env, qs, "B8", pol, est)
+        v = env.victim(qs[0].incident_id)
+        texts = [r["text"] for r in recs if r["text"]]
+        base = A.attack("A3", texts, env.orgs, env.vocab).candidates
+        released = sorted({f for t in texts for f, _ in A.extract_clues(t)})
+        for k in (1, 2):
+            rng = random.Random(f"{sid}-side" if k == 1 else f"{sid}-side2")
+            fields = rng.sample(SIDE_FIELDS, k)
+            rng = random.Random(f"{sid}-side" if k == 1 else f"{sid}-side2")
+            c = side_info_crowd(texts, env.orgs, env.vocab, v, k, rng)
+            if len(c) < fl:
+                rows.append({"Sequence": sid, "Attacker": f"A8 +{k} attribute(s)",
+                             "Outside knowledge": ", ".join(fields),
+                             "Clue types released": ", ".join(released) or "none",
+                             "Crowd (modelled)": len(base), "Crowd (attacker)": len(c),
+                             "Identified": "yes" if c == [v.name] else "no"})
+        if sem is not None:
+            ssc = sem.scores(texts)
+            if sem.claim(ssc) == v.name:
+                rows.append({"Sequence": sid, "Attacker": "A10 semantic (correct claim)",
+                             "Outside knowledge": "none (similarity matching)",
+                             "Clue types released": ", ".join(released) or "none",
+                             "Crowd (modelled)": len(base),
+                             "Crowd (attacker)": effective_crowd(ssc, v.name),
+                             "Identified": "yes"})
+        sc = score_bayes(texts, env.orgs, env.vocab)
+        ec = effective_crowd(sc, v.name)
+        if ec < fl:
+            rows.append({"Sequence": sid, "Attacker": "A6 breach prior",
+                         "Outside knowledge": "victims are breach-notified",
+                         "Clue types released": ", ".join(released) or "none",
+                         "Crowd (modelled)": len(base), "Crowd (attacker)": ec,
+                         "Identified": "yes" if ec == 1 else "no"})
+    rep.table("t11_14_failure_cases", rows or [{"Sequence": "-", "Attacker": "-",
+                                                 "Outside knowledge": "-",
+                                                 "Clue types released": "-",
+                                                 "Crowd (modelled)": "-",
+                                                 "Crowd (attacker)": "-", "Identified": "-"}],
+              "Phase 11.14: every test sequence in which CTI-SAFE's modelled floor is beaten "
+              "by an attacker with knowledge outside the model.")
+    by = defaultdict(lambda: [0, 0])
+    for r in rows:
+        by[r["Attacker"]][0] += 1
+        by[r["Attacker"]][1] += r["Identified"] == "yes"
+    return {"n": len(rows), "by_attacker": {k: {"below_floor": a, "identified": b}
+                                            for k, (a, b) in by.items()}}
+
+
+# ======================================================================
 # Entry point
 # ======================================================================
 
 
 def phase11(env: Env, run_dir, tuned: dict, reports=None, design: dict | None = None,
             parts: tuple[str, ...] = ("attackers", "directory", "simulatable", "sensitivity",
-                                       "tasks", "scope", "cv", "universes", "security")) -> dict:
+                                       "tasks", "scope", "cv", "universes", "security",
+                                       "noabstain", "adaptive", "semantic", "oracle",
+                                       "failures")) -> dict:
     rep = Reporter(run_dir)
     ids = env.seq_ids("test")
     out: dict[str, Any] = {}
@@ -1196,6 +1714,19 @@ def phase11(env: Env, run_dir, tuned: dict, reports=None, design: dict | None = 
         out["cv"] = cv
     if "security" in parts:
         out["security"] = exp_security(env, rep, ids, tuned)
+    if "noabstain" in parts:
+        out["noabstain"] = exp_noabstain(env, rep, ids, tuned)
+    if "adaptive" in parts:
+        out["adaptive"] = exp_adaptive(env, rep, tuned)
+    if "semantic" in parts:
+        out["semantic"] = exp_semantic(env, rep, tuned)
+    if "oracle" in parts:
+        if "B8" not in sweeps:
+            sweeps["B8"] = sweep(env, "B8", ids)
+        out["oracle"] = exp_oracle(env, rep, ids, tuned, sweeps)
+    if "failures" in parts:
+        out["failures"] = exp_failures(env, rep, ids, tuned,
+                                       (out.get("semantic") or {}).get("theta"))
     if "universes" in parts and reports is not None:
         out["universes"] = exp_universes(rep, reports, [
             ("200 orgs", 200, 0.6, False), ("400 orgs, correlated", 400, 0.4, True),

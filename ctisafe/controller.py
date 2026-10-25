@@ -169,6 +169,11 @@ def run_sequence(
             )
             out.append(res)
             continue
+        if not ledger.verify(scope):  # fail closed: a ledger that does not verify is not used
+            out.append(QueryResult(q.query_id, scope, q.position, q.task.value, "abstain", None,
+                                   None, 0.0, 1.0, 0.0, (time.perf_counter() - t0) * 1e3,
+                                   len(cands), 0, [{"reason": "ledger failed verification"}]))
+            continue
         history = ledger.history(scope)
         chosen, rows, r_prev = decide(q, inc, cands, history, est, policy)
         lat = (time.perf_counter() - t0) * 1e3

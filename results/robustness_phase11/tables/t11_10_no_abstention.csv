@@ -1,0 +1,4 @@
+Variant,Utility,Task-sufficient answers,Abstain,Forced releases,P@1,P@1 95% CI,Identified (A4),Below floor
+CTI-SAFE (abstains),0.864,0.967,0.033,0.0,0.076,"[0.070, 0.082]",0.0,0.0
+- abstention: send the most private candidate,0.864,0.967,0.0,0.033,0.076,"[0.070, 0.082]",0.0,0.0
+- abstention: send the most useful candidate,0.91,1.0,0.0,0.2,0.366,"[0.361, 0.371]",0.333,0.333

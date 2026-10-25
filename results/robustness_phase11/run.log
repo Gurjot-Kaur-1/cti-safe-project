@@ -1,185 +1,368 @@
-2026-10-25 05:26:04,568 phase 11 on SMAH-CTI, seed 13 (294 sequences), tuned budgets {'B5': 0.7, 'B6': 0.2, 'B8': 0.7, 'E2': 0.1}, parts ['attackers', 'directory', 'simulatable', 'sensitivity', 'tasks', 'scope', 'cv', 'universes', 'security']
-2026-10-25 05:26:24,380 maxp pruned
-2026-10-25 05:26:24,387 cmap pruned
-2026-10-25 05:26:24,387 kern dropped
-2026-10-25 05:26:24,388 post pruned
-2026-10-25 05:26:24,388 FFTM dropped
-2026-10-25 05:26:24,389 GPOS pruned
-2026-10-25 05:26:24,392 GSUB pruned
-2026-10-25 05:26:24,396 glyf pruned
-2026-10-25 05:26:24,397 Added gid0 to subset
-2026-10-25 05:26:24,397 Added first four glyphs to subset
-2026-10-25 05:26:24,397 Closing glyph list over 'GSUB': 5 glyphs before
-2026-10-25 05:26:24,397 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
-2026-10-25 05:26:24,398 Glyph IDs:   [0, 1, 2, 3, 51]
-2026-10-25 05:26:24,398 Closed glyph list over 'GSUB': 5 glyphs after
-2026-10-25 05:26:24,398 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
-2026-10-25 05:26:24,399 Glyph IDs:   [0, 1, 2, 3, 51]
-2026-10-25 05:26:24,399 Closing glyph list over 'glyf': 5 glyphs before
-2026-10-25 05:26:24,399 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
-2026-10-25 05:26:24,399 Glyph IDs:   [0, 1, 2, 3, 51]
-2026-10-25 05:26:24,399 Closed glyph list over 'glyf': 5 glyphs after
-2026-10-25 05:26:24,399 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
-2026-10-25 05:26:24,399 Glyph IDs:   [0, 1, 2, 3, 51]
-2026-10-25 05:26:24,399 Retaining 5 glyphs
-2026-10-25 05:26:24,399 head subsetting not needed
-2026-10-25 05:26:24,400 hhea subsetting not needed
-2026-10-25 05:26:24,400 maxp subsetting not needed
-2026-10-25 05:26:24,400 OS/2 subsetting not needed
-2026-10-25 05:26:24,405 hmtx subsetted
-2026-10-25 05:26:24,407 cmap subsetted
-2026-10-25 05:26:24,407 fpgm subsetting not needed
-2026-10-25 05:26:24,407 prep subsetting not needed
-2026-10-25 05:26:24,407 cvt  subsetting not needed
-2026-10-25 05:26:24,407 loca subsetting not needed
-2026-10-25 05:26:24,407 post subsetted
-2026-10-25 05:26:24,407 gasp subsetting not needed
-2026-10-25 05:26:24,408 GDEF subsetted
-2026-10-25 05:26:24,418 GPOS subsetted
-2026-10-25 05:26:24,418 GSUB subsetted
-2026-10-25 05:26:24,419 name subsetting not needed
-2026-10-25 05:26:24,419 glyf subsetted
-2026-10-25 05:26:24,420 head pruned
-2026-10-25 05:26:24,420 OS/2 Unicode ranges pruned: [0]
-2026-10-25 05:26:24,420 OS/2 CodePage ranges pruned: [0]
-2026-10-25 05:26:24,420 glyf pruned
-2026-10-25 05:26:24,420 GDEF pruned
-2026-10-25 05:26:24,420 GPOS pruned
-2026-10-25 05:26:24,421 GSUB pruned
-2026-10-25 05:26:24,422 name pruned
-2026-10-25 05:26:24,426 maxp pruned
-2026-10-25 05:26:24,434 cmap pruned
-2026-10-25 05:26:24,434 kern dropped
-2026-10-25 05:26:24,434 post pruned
-2026-10-25 05:26:24,434 FFTM dropped
-2026-10-25 05:26:24,435 GPOS pruned
-2026-10-25 05:26:24,438 GSUB pruned
-2026-10-25 05:26:24,442 glyf pruned
-2026-10-25 05:26:24,442 Added gid0 to subset
-2026-10-25 05:26:24,442 Added first four glyphs to subset
-2026-10-25 05:26:24,443 Closing glyph list over 'MATH': 5 glyphs before
-2026-10-25 05:26:24,443 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
-2026-10-25 05:26:24,443 Glyph IDs:   [0, 1, 2, 3, 20]
-2026-10-25 05:26:24,444 Closed glyph list over 'MATH': 5 glyphs after
-2026-10-25 05:26:24,444 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
-2026-10-25 05:26:24,444 Glyph IDs:   [0, 1, 2, 3, 20]
-2026-10-25 05:26:24,444 Closing glyph list over 'GSUB': 5 glyphs before
-2026-10-25 05:26:24,444 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
-2026-10-25 05:26:24,444 Glyph IDs:   [0, 1, 2, 3, 20]
-2026-10-25 05:26:24,446 Closed glyph list over 'GSUB': 5 glyphs after
-2026-10-25 05:26:24,446 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
-2026-10-25 05:26:24,446 Glyph IDs:   [0, 1, 2, 3, 20]
-2026-10-25 05:26:24,446 Closing glyph list over 'glyf': 5 glyphs before
-2026-10-25 05:26:24,446 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
-2026-10-25 05:26:24,446 Glyph IDs:   [0, 1, 2, 3, 20]
-2026-10-25 05:26:24,446 Closed glyph list over 'glyf': 5 glyphs after
-2026-10-25 05:26:24,446 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
-2026-10-25 05:26:24,446 Glyph IDs:   [0, 1, 2, 3, 20]
-2026-10-25 05:26:24,447 Retaining 5 glyphs
-2026-10-25 05:26:24,447 head subsetting not needed
-2026-10-25 05:26:24,447 hhea subsetting not needed
-2026-10-25 05:26:24,447 maxp subsetting not needed
-2026-10-25 05:26:24,447 OS/2 subsetting not needed
-2026-10-25 05:26:24,449 hmtx subsetted
-2026-10-25 05:26:24,451 cmap subsetted
-2026-10-25 05:26:24,451 fpgm subsetting not needed
-2026-10-25 05:26:24,451 prep subsetting not needed
-2026-10-25 05:26:24,451 cvt  subsetting not needed
-2026-10-25 05:26:24,451 loca subsetting not needed
-2026-10-25 05:26:24,451 post subsetted
-2026-10-25 05:26:24,451 gasp subsetting not needed
-2026-10-25 05:26:24,451 MATH subsetted
-2026-10-25 05:26:24,453 GDEF subsetted
-2026-10-25 05:26:24,469 GPOS subsetted
-2026-10-25 05:26:24,469 GSUB subsetted
-2026-10-25 05:26:24,469 name subsetting not needed
-2026-10-25 05:26:24,471 glyf subsetted
-2026-10-25 05:26:24,471 head pruned
-2026-10-25 05:26:24,471 OS/2 Unicode ranges pruned: [0]
-2026-10-25 05:26:24,471 OS/2 CodePage ranges pruned: [0]
-2026-10-25 05:26:24,471 glyf pruned
-2026-10-25 05:26:24,471 GDEF pruned
-2026-10-25 05:26:24,472 GPOS pruned
-2026-10-25 05:26:24,472 GSUB pruned
-2026-10-25 05:26:24,473 name pruned
-2026-10-25 05:26:24,477 maxp pruned
-2026-10-25 05:26:24,482 cmap pruned
-2026-10-25 05:26:24,482 post pruned
-2026-10-25 05:26:24,483 CFF  pruned
-2026-10-25 05:26:24,484 GPOS pruned
-2026-10-25 05:26:24,488 GSUB pruned
-2026-10-25 05:26:24,488 Added .notdef to subset
-2026-10-25 05:26:24,488 Closing glyph list over 'GSUB': 51 glyphs before
-2026-10-25 05:26:24,488 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'equal.case', 'f', 'four', 'g', 'h', 'hyphen', 'i', 'k', 'l', 'm', 'n', 'nine', 'o', 'one', 'p', 'parenleft', 'parenright', 'period', 'plus', 'r', 's', 'seven', 'six', 'space', 't', 'three', 'two', 'u', 'v', 'w', 'x', 'y', 'z', 'zero']
-2026-10-25 05:26:24,488 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1461, 1503, 1504, 1524, 1535, 1771]
-2026-10-25 05:26:24,520 Closed glyph list over 'GSUB': 82 glyphs after
-2026-10-25 05:26:24,520 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'equal.case', 'f', 'four', 'four.dnom', 'four.numr', 'g', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'parenleft', 'parenleft.case', 'parenleft.dnom', 'parenleft.numr', 'parenright', 'parenright.case', 'parenright.dnom', 'parenright.numr', 'period', 'plus', 'plus.case', 'plus.dnom', 'plus.numr', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'w', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
-2026-10-25 05:26:24,521 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1448, 1449, 1461, 1473, 1503, 1504, 1524, 1535, 1537, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1686, 1688, 1689, 1690, 1692, 1695, 1696, 1697, 1699, 1701, 1702, 1704, 1707, 1709, 1710, 1711, 1713, 1716, 1717, 1771]
-2026-10-25 05:26:24,521 Closing glyph list over 'CFF ': 82 glyphs before
-2026-10-25 05:26:24,521 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'equal.case', 'f', 'four', 'four.dnom', 'four.numr', 'g', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'parenleft', 'parenleft.case', 'parenleft.dnom', 'parenleft.numr', 'parenright', 'parenright.case', 'parenright.dnom', 'parenright.numr', 'period', 'plus', 'plus.case', 'plus.dnom', 'plus.numr', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'w', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
-2026-10-25 05:26:24,521 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1448, 1449, 1461, 1473, 1503, 1504, 1524, 1535, 1537, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1686, 1688, 1689, 1690, 1692, 1695, 1696, 1697, 1699, 1701, 1702, 1704, 1707, 1709, 1710, 1711, 1713, 1716, 1717, 1771]
-2026-10-25 05:26:24,525 Closed glyph list over 'CFF ': 82 glyphs after
-2026-10-25 05:26:24,525 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'equal.case', 'f', 'four', 'four.dnom', 'four.numr', 'g', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'parenleft', 'parenleft.case', 'parenleft.dnom', 'parenleft.numr', 'parenright', 'parenright.case', 'parenright.dnom', 'parenright.numr', 'period', 'plus', 'plus.case', 'plus.dnom', 'plus.numr', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'w', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
-2026-10-25 05:26:24,526 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1448, 1449, 1461, 1473, 1503, 1504, 1524, 1535, 1537, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1686, 1688, 1689, 1690, 1692, 1695, 1696, 1697, 1699, 1701, 1702, 1704, 1707, 1709, 1710, 1711, 1713, 1716, 1717, 1771]
-2026-10-25 05:26:24,526 Retaining 82 glyphs
-2026-10-25 05:26:24,526 head subsetting not needed
-2026-10-25 05:26:24,526 hhea subsetting not needed
-2026-10-25 05:26:24,526 maxp subsetting not needed
-2026-10-25 05:26:24,526 OS/2 subsetting not needed
-2026-10-25 05:26:24,527 cmap subsetted
-2026-10-25 05:26:24,527 post subsetted
-2026-10-25 05:26:24,528 CFF  subsetted
-2026-10-25 05:26:24,529 hmtx subsetted
-2026-10-25 05:26:24,530 GDEF subsetted
-2026-10-25 05:26:24,577 GPOS subsetted
-2026-10-25 05:26:24,597 GSUB subsetted
-2026-10-25 05:26:24,597 name subsetting not needed
-2026-10-25 05:26:24,598 head pruned
-2026-10-25 05:26:24,598 OS/2 Unicode ranges pruned: [0, 60]
-2026-10-25 05:26:24,598 OS/2 CodePage ranges pruned: [0]
-2026-10-25 05:26:24,602 CFF  pruned
-2026-10-25 05:26:24,602 GDEF pruned
-2026-10-25 05:26:24,602 GPOS pruned
-2026-10-25 05:26:24,603 GSUB pruned
-2026-10-25 05:26:24,640 name pruned
-2026-10-25 05:26:24,663 maxp pruned
-2026-10-25 05:26:24,668 cmap pruned
-2026-10-25 05:26:24,669 post pruned
-2026-10-25 05:26:24,670 CFF  pruned
-2026-10-25 05:26:24,670 GPOS pruned
-2026-10-25 05:26:24,674 GSUB pruned
-2026-10-25 05:26:24,674 Added .notdef to subset
-2026-10-25 05:26:24,674 Closing glyph list over 'GSUB': 2 glyphs before
-2026-10-25 05:26:24,674 Glyph names: ['.notdef', 'hyphen.case']
-2026-10-25 05:26:24,675 Glyph IDs:   [0, 1473]
-2026-10-25 05:26:24,679 Closed glyph list over 'GSUB': 2 glyphs after
-2026-10-25 05:26:24,679 Glyph names: ['.notdef', 'hyphen.case']
-2026-10-25 05:26:24,679 Glyph IDs:   [0, 1473]
-2026-10-25 05:26:24,679 Closing glyph list over 'CFF ': 2 glyphs before
-2026-10-25 05:26:24,679 Glyph names: ['.notdef', 'hyphen.case']
-2026-10-25 05:26:24,680 Glyph IDs:   [0, 1473]
-2026-10-25 05:26:24,680 Closed glyph list over 'CFF ': 2 glyphs after
-2026-10-25 05:26:24,680 Glyph names: ['.notdef', 'hyphen.case']
-2026-10-25 05:26:24,680 Glyph IDs:   [0, 1473]
-2026-10-25 05:26:24,680 Retaining 2 glyphs
-2026-10-25 05:26:24,680 head subsetting not needed
-2026-10-25 05:26:24,680 hhea subsetting not needed
-2026-10-25 05:26:24,680 maxp subsetting not needed
-2026-10-25 05:26:24,680 OS/2 subsetting not needed
-2026-10-25 05:26:24,681 cmap subsetted
-2026-10-25 05:26:24,681 post subsetted
-2026-10-25 05:26:24,682 CFF  subsetted
-2026-10-25 05:26:24,683 hmtx subsetted
-2026-10-25 05:26:24,685 GDEF subsetted
-2026-10-25 05:26:24,707 GPOS subsetted
-2026-10-25 05:26:24,714 GSUB subsetted
-2026-10-25 05:26:24,714 name subsetting not needed
-2026-10-25 05:26:24,715 head pruned
-2026-10-25 05:26:24,715 OS/2 Unicode ranges pruned: [60]
-2026-10-25 05:26:24,715 OS/2 CodePage ranges pruned: [0]
-2026-10-25 05:26:24,716 CFF  pruned
-2026-10-25 05:26:24,716 GDEF pruned to empty; dropped
-2026-10-25 05:26:24,716 GPOS pruned
-2026-10-25 05:26:24,716 GSUB pruned
-2026-10-25 05:26:24,717 name pruned
-2026-10-25 05:30:04,308 done in 240 s -> experiments/runs/20261025-052604_phase11_phase9_full_nogit
+2026-10-25 09:25:40,749 phase 11 on SMAH-CTI, seed 13 (294 sequences), tuned budgets {'B5': 0.7, 'B6': 0.2, 'B8': 0.7, 'E2': 0.1}, parts ['attackers', 'directory', 'simulatable', 'sensitivity', 'tasks', 'scope', 'cv', 'universes', 'security', 'noabstain', 'adaptive', 'semantic', 'oracle', 'failures']
+2026-10-25 09:25:57,993 maxp pruned
+2026-10-25 09:25:58,004 cmap pruned
+2026-10-25 09:25:58,005 kern dropped
+2026-10-25 09:25:58,005 post pruned
+2026-10-25 09:25:58,005 FFTM dropped
+2026-10-25 09:25:58,007 GPOS pruned
+2026-10-25 09:25:58,011 GSUB pruned
+2026-10-25 09:25:58,014 glyf pruned
+2026-10-25 09:25:58,015 Added gid0 to subset
+2026-10-25 09:25:58,015 Added first four glyphs to subset
+2026-10-25 09:25:58,015 Closing glyph list over 'GSUB': 5 glyphs before
+2026-10-25 09:25:58,015 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:25:58,015 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:25:58,016 Closed glyph list over 'GSUB': 5 glyphs after
+2026-10-25 09:25:58,016 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:25:58,016 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:25:58,016 Closing glyph list over 'glyf': 5 glyphs before
+2026-10-25 09:25:58,016 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:25:58,016 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:25:58,016 Closed glyph list over 'glyf': 5 glyphs after
+2026-10-25 09:25:58,016 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:25:58,017 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:25:58,017 Retaining 5 glyphs
+2026-10-25 09:25:58,017 head subsetting not needed
+2026-10-25 09:25:58,017 hhea subsetting not needed
+2026-10-25 09:25:58,017 maxp subsetting not needed
+2026-10-25 09:25:58,017 OS/2 subsetting not needed
+2026-10-25 09:25:58,022 hmtx subsetted
+2026-10-25 09:25:58,024 cmap subsetted
+2026-10-25 09:25:58,024 fpgm subsetting not needed
+2026-10-25 09:25:58,024 prep subsetting not needed
+2026-10-25 09:25:58,024 cvt  subsetting not needed
+2026-10-25 09:25:58,024 loca subsetting not needed
+2026-10-25 09:25:58,024 post subsetted
+2026-10-25 09:25:58,024 gasp subsetting not needed
+2026-10-25 09:25:58,025 GDEF subsetted
+2026-10-25 09:25:58,034 GPOS subsetted
+2026-10-25 09:25:58,035 GSUB subsetted
+2026-10-25 09:25:58,035 name subsetting not needed
+2026-10-25 09:25:58,036 glyf subsetted
+2026-10-25 09:25:58,036 head pruned
+2026-10-25 09:25:58,036 OS/2 Unicode ranges pruned: [0]
+2026-10-25 09:25:58,037 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:25:58,037 glyf pruned
+2026-10-25 09:25:58,037 GDEF pruned
+2026-10-25 09:25:58,037 GPOS pruned
+2026-10-25 09:25:58,037 GSUB pruned
+2026-10-25 09:25:58,038 name pruned
+2026-10-25 09:25:58,042 maxp pruned
+2026-10-25 09:25:58,048 cmap pruned
+2026-10-25 09:25:58,048 kern dropped
+2026-10-25 09:25:58,048 post pruned
+2026-10-25 09:25:58,048 FFTM dropped
+2026-10-25 09:25:58,049 GPOS pruned
+2026-10-25 09:25:58,051 GSUB pruned
+2026-10-25 09:25:58,055 glyf pruned
+2026-10-25 09:25:58,056 Added gid0 to subset
+2026-10-25 09:25:58,056 Added first four glyphs to subset
+2026-10-25 09:25:58,056 Closing glyph list over 'MATH': 5 glyphs before
+2026-10-25 09:25:58,056 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:25:58,056 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:25:58,057 Closed glyph list over 'MATH': 5 glyphs after
+2026-10-25 09:25:58,057 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:25:58,057 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:25:58,057 Closing glyph list over 'GSUB': 5 glyphs before
+2026-10-25 09:25:58,057 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:25:58,057 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:25:58,059 Closed glyph list over 'GSUB': 5 glyphs after
+2026-10-25 09:25:58,059 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:25:58,059 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:25:58,059 Closing glyph list over 'glyf': 5 glyphs before
+2026-10-25 09:25:58,059 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:25:58,059 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:25:58,059 Closed glyph list over 'glyf': 5 glyphs after
+2026-10-25 09:25:58,059 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:25:58,059 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:25:58,060 Retaining 5 glyphs
+2026-10-25 09:25:58,060 head subsetting not needed
+2026-10-25 09:25:58,060 hhea subsetting not needed
+2026-10-25 09:25:58,060 maxp subsetting not needed
+2026-10-25 09:25:58,060 OS/2 subsetting not needed
+2026-10-25 09:25:58,062 hmtx subsetted
+2026-10-25 09:25:58,064 cmap subsetted
+2026-10-25 09:25:58,064 fpgm subsetting not needed
+2026-10-25 09:25:58,064 prep subsetting not needed
+2026-10-25 09:25:58,064 cvt  subsetting not needed
+2026-10-25 09:25:58,064 loca subsetting not needed
+2026-10-25 09:25:58,064 post subsetted
+2026-10-25 09:25:58,064 gasp subsetting not needed
+2026-10-25 09:25:58,064 MATH subsetted
+2026-10-25 09:25:58,066 GDEF subsetted
+2026-10-25 09:25:58,080 GPOS subsetted
+2026-10-25 09:25:58,081 GSUB subsetted
+2026-10-25 09:25:58,081 name subsetting not needed
+2026-10-25 09:25:58,082 glyf subsetted
+2026-10-25 09:25:58,082 head pruned
+2026-10-25 09:25:58,082 OS/2 Unicode ranges pruned: [0]
+2026-10-25 09:25:58,082 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:25:58,082 glyf pruned
+2026-10-25 09:25:58,082 GDEF pruned
+2026-10-25 09:25:58,083 GPOS pruned
+2026-10-25 09:25:58,083 GSUB pruned
+2026-10-25 09:25:58,084 name pruned
+2026-10-25 09:25:58,088 maxp pruned
+2026-10-25 09:25:58,092 cmap pruned
+2026-10-25 09:25:58,093 post pruned
+2026-10-25 09:25:58,094 CFF  pruned
+2026-10-25 09:25:58,095 GPOS pruned
+2026-10-25 09:25:58,098 GSUB pruned
+2026-10-25 09:25:58,098 Added .notdef to subset
+2026-10-25 09:25:58,098 Closing glyph list over 'GSUB': 51 glyphs before
+2026-10-25 09:25:58,098 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'equal.case', 'f', 'four', 'g', 'h', 'hyphen', 'i', 'k', 'l', 'm', 'n', 'nine', 'o', 'one', 'p', 'parenleft', 'parenright', 'period', 'plus', 'r', 's', 'seven', 'six', 'space', 't', 'three', 'two', 'u', 'v', 'w', 'x', 'y', 'z', 'zero']
+2026-10-25 09:25:58,099 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1461, 1503, 1504, 1524, 1535, 1771]
+2026-10-25 09:25:58,127 Closed glyph list over 'GSUB': 82 glyphs after
+2026-10-25 09:25:58,127 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'equal.case', 'f', 'four', 'four.dnom', 'four.numr', 'g', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'parenleft', 'parenleft.case', 'parenleft.dnom', 'parenleft.numr', 'parenright', 'parenright.case', 'parenright.dnom', 'parenright.numr', 'period', 'plus', 'plus.case', 'plus.dnom', 'plus.numr', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'w', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
+2026-10-25 09:25:58,127 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1448, 1449, 1461, 1473, 1503, 1504, 1524, 1535, 1537, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1686, 1688, 1689, 1690, 1692, 1695, 1696, 1697, 1699, 1701, 1702, 1704, 1707, 1709, 1710, 1711, 1713, 1716, 1717, 1771]
+2026-10-25 09:25:58,128 Closing glyph list over 'CFF ': 82 glyphs before
+2026-10-25 09:25:58,128 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'equal.case', 'f', 'four', 'four.dnom', 'four.numr', 'g', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'parenleft', 'parenleft.case', 'parenleft.dnom', 'parenleft.numr', 'parenright', 'parenright.case', 'parenright.dnom', 'parenright.numr', 'period', 'plus', 'plus.case', 'plus.dnom', 'plus.numr', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'w', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
+2026-10-25 09:25:58,128 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1448, 1449, 1461, 1473, 1503, 1504, 1524, 1535, 1537, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1686, 1688, 1689, 1690, 1692, 1695, 1696, 1697, 1699, 1701, 1702, 1704, 1707, 1709, 1710, 1711, 1713, 1716, 1717, 1771]
+2026-10-25 09:25:58,132 Closed glyph list over 'CFF ': 82 glyphs after
+2026-10-25 09:25:58,132 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'S', 'T', 'a', 'b', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'equal.case', 'f', 'four', 'four.dnom', 'four.numr', 'g', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'parenleft', 'parenleft.case', 'parenleft.dnom', 'parenleft.numr', 'parenright', 'parenright.case', 'parenright.dnom', 'parenright.numr', 'period', 'plus', 'plus.case', 'plus.dnom', 'plus.numr', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'w', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
+2026-10-25 09:25:58,132 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 398, 412, 508, 579, 587, 598, 615, 648, 659, 671, 690, 729, 738, 768, 775, 792, 845, 854, 873, 891, 917, 982, 986, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1351, 1352, 1353, 1354, 1439, 1440, 1448, 1449, 1461, 1473, 1503, 1504, 1524, 1535, 1537, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1686, 1688, 1689, 1690, 1692, 1695, 1696, 1697, 1699, 1701, 1702, 1704, 1707, 1709, 1710, 1711, 1713, 1716, 1717, 1771]
+2026-10-25 09:25:58,132 Retaining 82 glyphs
+2026-10-25 09:25:58,132 head subsetting not needed
+2026-10-25 09:25:58,132 hhea subsetting not needed
+2026-10-25 09:25:58,132 maxp subsetting not needed
+2026-10-25 09:25:58,132 OS/2 subsetting not needed
+2026-10-25 09:25:58,133 cmap subsetted
+2026-10-25 09:25:58,133 post subsetted
+2026-10-25 09:25:58,134 CFF  subsetted
+2026-10-25 09:25:58,135 hmtx subsetted
+2026-10-25 09:25:58,136 GDEF subsetted
+2026-10-25 09:25:58,164 GPOS subsetted
+2026-10-25 09:25:58,172 GSUB subsetted
+2026-10-25 09:25:58,172 name subsetting not needed
+2026-10-25 09:25:58,172 head pruned
+2026-10-25 09:25:58,173 OS/2 Unicode ranges pruned: [0, 60]
+2026-10-25 09:25:58,173 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:25:58,177 CFF  pruned
+2026-10-25 09:25:58,177 GDEF pruned
+2026-10-25 09:25:58,177 GPOS pruned
+2026-10-25 09:25:58,178 GSUB pruned
+2026-10-25 09:25:58,213 name pruned
+2026-10-25 09:25:58,233 maxp pruned
+2026-10-25 09:25:58,238 cmap pruned
+2026-10-25 09:25:58,238 post pruned
+2026-10-25 09:25:58,239 CFF  pruned
+2026-10-25 09:25:58,240 GPOS pruned
+2026-10-25 09:25:58,243 GSUB pruned
+2026-10-25 09:25:58,243 Added .notdef to subset
+2026-10-25 09:25:58,243 Closing glyph list over 'GSUB': 2 glyphs before
+2026-10-25 09:25:58,243 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:25:58,244 Glyph IDs:   [0, 1473]
+2026-10-25 09:25:58,248 Closed glyph list over 'GSUB': 2 glyphs after
+2026-10-25 09:25:58,248 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:25:58,248 Glyph IDs:   [0, 1473]
+2026-10-25 09:25:58,248 Closing glyph list over 'CFF ': 2 glyphs before
+2026-10-25 09:25:58,248 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:25:58,248 Glyph IDs:   [0, 1473]
+2026-10-25 09:25:58,249 Closed glyph list over 'CFF ': 2 glyphs after
+2026-10-25 09:25:58,249 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:25:58,249 Glyph IDs:   [0, 1473]
+2026-10-25 09:25:58,249 Retaining 2 glyphs
+2026-10-25 09:25:58,249 head subsetting not needed
+2026-10-25 09:25:58,249 hhea subsetting not needed
+2026-10-25 09:25:58,249 maxp subsetting not needed
+2026-10-25 09:25:58,249 OS/2 subsetting not needed
+2026-10-25 09:25:58,250 cmap subsetted
+2026-10-25 09:25:58,250 post subsetted
+2026-10-25 09:25:58,251 CFF  subsetted
+2026-10-25 09:25:58,252 hmtx subsetted
+2026-10-25 09:25:58,253 GDEF subsetted
+2026-10-25 09:25:58,273 GPOS subsetted
+2026-10-25 09:25:58,280 GSUB subsetted
+2026-10-25 09:25:58,280 name subsetting not needed
+2026-10-25 09:25:58,280 head pruned
+2026-10-25 09:25:58,280 OS/2 Unicode ranges pruned: [60]
+2026-10-25 09:25:58,280 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:25:58,281 CFF  pruned
+2026-10-25 09:25:58,281 GDEF pruned to empty; dropped
+2026-10-25 09:25:58,281 GPOS pruned
+2026-10-25 09:25:58,281 GSUB pruned
+2026-10-25 09:25:58,282 name pruned
+2026-10-25 09:29:04,939 maxp pruned
+2026-10-25 09:29:04,945 cmap pruned
+2026-10-25 09:29:04,945 kern dropped
+2026-10-25 09:29:04,946 post pruned
+2026-10-25 09:29:04,946 FFTM dropped
+2026-10-25 09:29:04,947 GPOS pruned
+2026-10-25 09:29:04,949 GSUB pruned
+2026-10-25 09:29:04,952 glyf pruned
+2026-10-25 09:29:04,953 Added gid0 to subset
+2026-10-25 09:29:04,953 Added first four glyphs to subset
+2026-10-25 09:29:04,953 Closing glyph list over 'GSUB': 5 glyphs before
+2026-10-25 09:29:04,954 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:29:04,954 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:29:04,955 Closed glyph list over 'GSUB': 5 glyphs after
+2026-10-25 09:29:04,955 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:29:04,955 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:29:04,955 Closing glyph list over 'glyf': 5 glyphs before
+2026-10-25 09:29:04,955 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:29:04,955 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:29:04,955 Closed glyph list over 'glyf': 5 glyphs after
+2026-10-25 09:29:04,955 Glyph names: ['.notdef', '.null', 'P', 'nonmarkingreturn', 'space']
+2026-10-25 09:29:04,956 Glyph IDs:   [0, 1, 2, 3, 51]
+2026-10-25 09:29:04,956 Retaining 5 glyphs
+2026-10-25 09:29:04,956 head subsetting not needed
+2026-10-25 09:29:04,956 hhea subsetting not needed
+2026-10-25 09:29:04,956 maxp subsetting not needed
+2026-10-25 09:29:04,956 OS/2 subsetting not needed
+2026-10-25 09:29:04,958 hmtx subsetted
+2026-10-25 09:29:04,961 cmap subsetted
+2026-10-25 09:29:04,961 fpgm subsetting not needed
+2026-10-25 09:29:04,961 prep subsetting not needed
+2026-10-25 09:29:04,962 cvt  subsetting not needed
+2026-10-25 09:29:04,962 loca subsetting not needed
+2026-10-25 09:29:04,962 post subsetted
+2026-10-25 09:29:04,962 gasp subsetting not needed
+2026-10-25 09:29:04,964 GDEF subsetted
+2026-10-25 09:29:04,978 GPOS subsetted
+2026-10-25 09:29:04,978 GSUB subsetted
+2026-10-25 09:29:04,979 name subsetting not needed
+2026-10-25 09:29:04,980 glyf subsetted
+2026-10-25 09:29:04,980 head pruned
+2026-10-25 09:29:04,981 OS/2 Unicode ranges pruned: [0]
+2026-10-25 09:29:04,981 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:29:04,981 glyf pruned
+2026-10-25 09:29:04,981 GDEF pruned
+2026-10-25 09:29:04,981 GPOS pruned
+2026-10-25 09:29:04,982 GSUB pruned
+2026-10-25 09:29:04,983 name pruned
+2026-10-25 09:29:04,988 maxp pruned
+2026-10-25 09:29:04,999 cmap pruned
+2026-10-25 09:29:05,000 kern dropped
+2026-10-25 09:29:05,000 post pruned
+2026-10-25 09:29:05,000 FFTM dropped
+2026-10-25 09:29:05,001 GPOS pruned
+2026-10-25 09:29:05,005 GSUB pruned
+2026-10-25 09:29:05,012 glyf pruned
+2026-10-25 09:29:05,014 Added gid0 to subset
+2026-10-25 09:29:05,014 Added first four glyphs to subset
+2026-10-25 09:29:05,014 Closing glyph list over 'MATH': 5 glyphs before
+2026-10-25 09:29:05,014 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:29:05,015 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:29:05,015 Closed glyph list over 'MATH': 5 glyphs after
+2026-10-25 09:29:05,016 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:29:05,016 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:29:05,016 Closing glyph list over 'GSUB': 5 glyphs before
+2026-10-25 09:29:05,016 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:29:05,016 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:29:05,018 Closed glyph list over 'GSUB': 5 glyphs after
+2026-10-25 09:29:05,018 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:29:05,018 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:29:05,018 Closing glyph list over 'glyf': 5 glyphs before
+2026-10-25 09:29:05,018 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:29:05,019 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:29:05,019 Closed glyph list over 'glyf': 5 glyphs after
+2026-10-25 09:29:05,019 Glyph names: ['.notdef', '.null', 'nonmarkingreturn', 'one', 'space']
+2026-10-25 09:29:05,019 Glyph IDs:   [0, 1, 2, 3, 20]
+2026-10-25 09:29:05,019 Retaining 5 glyphs
+2026-10-25 09:29:05,020 head subsetting not needed
+2026-10-25 09:29:05,020 hhea subsetting not needed
+2026-10-25 09:29:05,020 maxp subsetting not needed
+2026-10-25 09:29:05,020 OS/2 subsetting not needed
+2026-10-25 09:29:05,024 hmtx subsetted
+2026-10-25 09:29:05,026 cmap subsetted
+2026-10-25 09:29:05,026 fpgm subsetting not needed
+2026-10-25 09:29:05,026 prep subsetting not needed
+2026-10-25 09:29:05,026 cvt  subsetting not needed
+2026-10-25 09:29:05,026 loca subsetting not needed
+2026-10-25 09:29:05,027 post subsetted
+2026-10-25 09:29:05,027 gasp subsetting not needed
+2026-10-25 09:29:05,027 MATH subsetted
+2026-10-25 09:29:05,029 GDEF subsetted
+2026-10-25 09:29:05,051 GPOS subsetted
+2026-10-25 09:29:05,052 GSUB subsetted
+2026-10-25 09:29:05,052 name subsetting not needed
+2026-10-25 09:29:05,054 glyf subsetted
+2026-10-25 09:29:05,054 head pruned
+2026-10-25 09:29:05,054 OS/2 Unicode ranges pruned: [0]
+2026-10-25 09:29:05,055 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:29:05,055 glyf pruned
+2026-10-25 09:29:05,055 GDEF pruned
+2026-10-25 09:29:05,055 GPOS pruned
+2026-10-25 09:29:05,055 GSUB pruned
+2026-10-25 09:29:05,057 name pruned
+2026-10-25 09:29:05,063 maxp pruned
+2026-10-25 09:29:05,072 cmap pruned
+2026-10-25 09:29:05,072 post pruned
+2026-10-25 09:29:05,074 CFF  pruned
+2026-10-25 09:29:05,075 GPOS pruned
+2026-10-25 09:29:05,081 GSUB pruned
+2026-10-25 09:29:05,082 Added .notdef to subset
+2026-10-25 09:29:05,082 Closing glyph list over 'GSUB': 47 glyphs before
+2026-10-25 09:29:05,082 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'Q', 'S', 'T', 'a', 'c', 'comma', 'd', 'e', 'eight', 'f', 'five', 'four', 'h', 'hyphen', 'i', 'k', 'l', 'm', 'n', 'nine', 'o', 'one', 'p', 'period', 'q', 'r', 's', 'seven', 'six', 'space', 't', 'three', 'two', 'u', 'v', 'x', 'y', 'z', 'zero']
+2026-10-25 09:29:05,082 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 383, 398, 412, 508, 587, 598, 615, 648, 671, 690, 729, 738, 768, 775, 792, 845, 851, 854, 873, 891, 917, 982, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1349, 1351, 1352, 1353, 1354, 1461, 1503, 1504, 1771]
+2026-10-25 09:29:05,111 Closed glyph list over 'GSUB': 71 glyphs after
+2026-10-25 09:29:05,111 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'Q', 'S', 'T', 'a', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'f', 'five', 'five.dnom', 'five.numr', 'four', 'four.dnom', 'four.numr', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'period', 'q', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
+2026-10-25 09:29:05,112 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 383, 398, 412, 508, 587, 598, 615, 648, 671, 690, 729, 738, 768, 775, 792, 845, 851, 854, 873, 891, 917, 982, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1349, 1351, 1352, 1353, 1354, 1461, 1473, 1503, 1504, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1685, 1686, 1688, 1689, 1690, 1697, 1699, 1701, 1702, 1704, 1706, 1707, 1709, 1710, 1711, 1771]
+2026-10-25 09:29:05,112 Closing glyph list over 'CFF ': 71 glyphs before
+2026-10-25 09:29:05,112 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'Q', 'S', 'T', 'a', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'f', 'five', 'five.dnom', 'five.numr', 'four', 'four.dnom', 'four.numr', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'period', 'q', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
+2026-10-25 09:29:05,112 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 383, 398, 412, 508, 587, 598, 615, 648, 671, 690, 729, 738, 768, 775, 792, 845, 851, 854, 873, 891, 917, 982, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1349, 1351, 1352, 1353, 1354, 1461, 1473, 1503, 1504, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1685, 1686, 1688, 1689, 1690, 1697, 1699, 1701, 1702, 1704, 1706, 1707, 1709, 1710, 1711, 1771]
+2026-10-25 09:29:05,118 Closed glyph list over 'CFF ': 71 glyphs after
+2026-10-25 09:29:05,118 Glyph names: ['.notdef', 'A', 'B', 'C', 'E', 'F', 'I', 'P', 'Q', 'S', 'T', 'a', 'c', 'comma', 'd', 'e', 'eight', 'eight.dnom', 'eight.numr', 'f', 'five', 'five.dnom', 'five.numr', 'four', 'four.dnom', 'four.numr', 'h', 'hyphen', 'hyphen.case', 'i', 'i.numr', 'k', 'l', 'm', 'multiply.case', 'n', 'n.numr', 'nine', 'nine.dnom', 'nine.numr', 'o', 'one', 'one.dnom', 'one.numr', 'p', 'period', 'q', 'r', 's', 'seven', 'seven.dnom', 'seven.numr', 'six', 'six.dnom', 'six.numr', 'space', 't', 'three', 'three.dnom', 'three.numr', 'two', 'two.dnom', 'two.numr', 'u', 'v', 'x', 'y', 'z', 'zero', 'zero.dnom', 'zero.numr']
+2026-10-25 09:29:05,118 Glyph IDs:   [0, 2, 65, 73, 95, 137, 197, 376, 383, 398, 412, 508, 587, 598, 615, 648, 671, 690, 729, 738, 768, 775, 792, 845, 851, 854, 873, 891, 917, 982, 995, 1000, 1024, 1343, 1344, 1345, 1347, 1348, 1349, 1351, 1352, 1353, 1354, 1461, 1473, 1503, 1504, 1539, 1564, 1565, 1676, 1678, 1680, 1681, 1683, 1685, 1686, 1688, 1689, 1690, 1697, 1699, 1701, 1702, 1704, 1706, 1707, 1709, 1710, 1711, 1771]
+2026-10-25 09:29:05,119 Retaining 71 glyphs
+2026-10-25 09:29:05,119 head subsetting not needed
+2026-10-25 09:29:05,119 hhea subsetting not needed
+2026-10-25 09:29:05,119 maxp subsetting not needed
+2026-10-25 09:29:05,119 OS/2 subsetting not needed
+2026-10-25 09:29:05,120 cmap subsetted
+2026-10-25 09:29:05,120 post subsetted
+2026-10-25 09:29:05,121 CFF  subsetted
+2026-10-25 09:29:05,123 hmtx subsetted
+2026-10-25 09:29:05,125 GDEF subsetted
+2026-10-25 09:29:05,370 GPOS subsetted
+2026-10-25 09:29:05,379 GSUB subsetted
+2026-10-25 09:29:05,379 name subsetting not needed
+2026-10-25 09:29:05,380 head pruned
+2026-10-25 09:29:05,380 OS/2 Unicode ranges pruned: [0]
+2026-10-25 09:29:05,380 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:29:05,383 CFF  pruned
+2026-10-25 09:29:05,383 GDEF pruned
+2026-10-25 09:29:05,384 GPOS pruned
+2026-10-25 09:29:05,384 GSUB pruned
+2026-10-25 09:29:05,410 name pruned
+2026-10-25 09:29:05,427 maxp pruned
+2026-10-25 09:29:05,432 cmap pruned
+2026-10-25 09:29:05,432 post pruned
+2026-10-25 09:29:05,433 CFF  pruned
+2026-10-25 09:29:05,434 GPOS pruned
+2026-10-25 09:29:05,437 GSUB pruned
+2026-10-25 09:29:05,438 Added .notdef to subset
+2026-10-25 09:29:05,438 Closing glyph list over 'GSUB': 2 glyphs before
+2026-10-25 09:29:05,438 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:29:05,438 Glyph IDs:   [0, 1473]
+2026-10-25 09:29:05,443 Closed glyph list over 'GSUB': 2 glyphs after
+2026-10-25 09:29:05,443 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:29:05,443 Glyph IDs:   [0, 1473]
+2026-10-25 09:29:05,443 Closing glyph list over 'CFF ': 2 glyphs before
+2026-10-25 09:29:05,443 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:29:05,443 Glyph IDs:   [0, 1473]
+2026-10-25 09:29:05,443 Closed glyph list over 'CFF ': 2 glyphs after
+2026-10-25 09:29:05,443 Glyph names: ['.notdef', 'hyphen.case']
+2026-10-25 09:29:05,443 Glyph IDs:   [0, 1473]
+2026-10-25 09:29:05,444 Retaining 2 glyphs
+2026-10-25 09:29:05,444 head subsetting not needed
+2026-10-25 09:29:05,444 hhea subsetting not needed
+2026-10-25 09:29:05,444 maxp subsetting not needed
+2026-10-25 09:29:05,444 OS/2 subsetting not needed
+2026-10-25 09:29:05,445 cmap subsetted
+2026-10-25 09:29:05,445 post subsetted
+2026-10-25 09:29:05,445 CFF  subsetted
+2026-10-25 09:29:05,447 hmtx subsetted
+2026-10-25 09:29:05,448 GDEF subsetted
+2026-10-25 09:29:05,467 GPOS subsetted
+2026-10-25 09:29:05,474 GSUB subsetted
+2026-10-25 09:29:05,474 name subsetting not needed
+2026-10-25 09:29:05,475 head pruned
+2026-10-25 09:29:05,475 OS/2 Unicode ranges pruned: [60]
+2026-10-25 09:29:05,475 OS/2 CodePage ranges pruned: [0]
+2026-10-25 09:29:05,476 CFF  pruned
+2026-10-25 09:29:05,476 GDEF pruned to empty; dropped
+2026-10-25 09:29:05,476 GPOS pruned
+2026-10-25 09:29:05,476 GSUB pruned
+2026-10-25 09:29:05,477 name pruned
+2026-10-25 09:30:29,186 done in 288 s -> experiments/runs/20261025-092540_phase11_phase9_full_nogit

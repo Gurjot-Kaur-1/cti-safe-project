@@ -232,3 +232,34 @@ key; `append(expected=)` optimistic concurrency; `save/load`; `rotate`.
 
 Terminology: R is a *normalised anonymity loss* relative to the modelled anonymity set, not a probability.
 With |S_0| = 400 and B = 0.7 the floor is 400^0.3 = 6.03, i.e. at least 7 organisations.
+
+### 14.1 Additional experiments (v6)
+
+| Exp | Question | Design |
+|---|---|---|
+| 11.10 | What does abstention contribute? | Same budget, candidates, utility, estimator. When no candidate is feasible: (a) abstain (CTI-SAFE); (b) send the most private candidate (lowest cumulative risk, keeps the budget); (c) send the most useful candidate without an exact identifier (may exceed the budget). |
+| 11.11 | Can an attacker that steers the questions do better? | In each of 10 questions the analyst adds one quasi-identifier at full detail, chosen by the attacker. *Adaptive*: the attacker keeps the anonymity set consistent with everything it has seen and asks for the field with the smallest expected remaining crowd; a field that was coarsened or withheld is asked again, up to twice. Compared with a fixed order (industry, region, time, unit, size) and random orders (5 per incident). Test incidents and all 98. |
+| 11.12 | Semantic attacker without exact string matching | A10: every public attribute value and every released sentence are embedded with character 3–5-gram TF-IDF; the evidence for a value is its best cosine similarity with any sentence; an organisation's score is the summed evidence for its own attributes. It claims an identification when top score − runner-up ≥ θ, θ tuned on dev releases (B1, B3) only. Reports P@1, P@5, claims, correct claims and false matches. |
+| 11.13 | How far is the online controller from optimal? | Oracle with hindsight: same menu, hard rule, U_min, E3 and budget, but it sees all 10 questions in advance and maximises total utility by dynamic programming over released clue sets. An upper bound, not a deployable competitor. |
+| 11.14 | Where does CTI-SAFE fail? | Every test sequence in which an attacker outside the model (A6, A8) leaves fewer than |S_0|^(1−B) organisations or identifies the victim. |
+
+### 14.2 Ledger scope, persistence and reset policy
+
+* **Scope.** One ledger per protected organisation (recommended default). Entries are keyed by the
+  HMAC token of the scope identifier. The main experiments scope the ledger to one 10-question
+  sequence; 11.6 shows that this is unsafe when an attacker can link sequences or incidents, and that
+  an organisation scope removes all identifications at a 0.011 utility cost.
+* **Sessions, users, incidents.** All analysts and sessions of the organisation share its scope.
+  Appends carry the history version they were decided on, so concurrent sessions cannot spend the
+  same budget twice (`append(expected=...)`). A later incident inherits the budget already spent.
+* **Persistence.** The ledger is an encrypted file (`save`/`load`); a reloaded ledger is used only if
+  its hash chain verifies, every record decrypts at its position and its length and head match the
+  external anchor.
+* **Reset.** None within a scope: the budget never renews, because renewing it voids
+  Proposition 2. A new scope starts only for a new organisation.
+* **Failure.** If the ledger does not verify, the controller abstains on every query (fail closed;
+  `controller.run_sequence`). If it is lost, the gateway must not start an empty ledger for the same
+  scope (that would reset the budget); it stays closed until a verified backup is restored.
+* **What it does not guarantee.** The ledger guarantees that the gateway remembers what it released.
+  It does not make the risk estimate correct, and it does not make identification impossible for an
+  attacker with knowledge outside the modelled directory (11.1, 11.2, 11.14).

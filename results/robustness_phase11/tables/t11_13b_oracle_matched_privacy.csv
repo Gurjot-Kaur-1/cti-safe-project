@@ -1,0 +1,3 @@
+Method,U at P@1<=0.02,U at P@1<=0.05,U at P@1<=0.1,U at P@1<=0.2
+B8 CTI-SAFE (online),0.848,0.857,0.864,0.875
+Oracle with hindsight,0.849,0.863,0.87,0.882

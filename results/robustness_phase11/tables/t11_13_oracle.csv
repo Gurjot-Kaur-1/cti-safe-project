@@ -1,0 +1,4 @@
+Method,Budget,Utility,Utility 95% CI,P@1,Identified (A4),Abstain
+B8 CTI-SAFE (online),0.7,0.864,"[0.861, 0.867]",0.076,0.0,0.033
+"Oracle with hindsight (upper bound, not deployable)",0.7,0.87,"[0.868, 0.872]",0.075,0.0,0.033
+Gap (oracle - CTI-SAFE),0.7,0.006,"[0.005, 0.008]",-,-,-

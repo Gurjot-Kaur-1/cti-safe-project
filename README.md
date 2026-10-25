@@ -26,7 +26,10 @@ public knowledge, and sends the most useful version that keeps the victim among 
 
 The ordering holds under 5-fold cross-validation over all 98 incidents, leave-one-sector-out tuning,
 12 utility settings, 5 seeds, four other universes and a second corpus (AnnoCTR). Attackers outside the
-model, directory errors, cross-incident linkage and attacks on the ledger are measured in RQ7–RQ9.
+model (white-box, adaptive, semantic, auxiliary-information), directory errors, cross-incident linkage and
+attacks on the ledger are measured in RQ7–RQ9, with every failure case listed; CTI-SAFE is within 0.006 utility
+of a hindsight-optimal oracle with the same constraints. See [CHANGELOG.md](CHANGELOG.md) for what changed
+in each version.
 Every number is in [`results/`](results/).
 
 ## Repository layout
@@ -34,9 +37,9 @@ Every number is in [`results/`](results/).
 ```
 ctisafe/        the method (19 modules; see METHOD.md for the formulas)
 configs/        one YAML file per experiment
-tests/          56 tests
+tests/          61 tests
 run.py          runs one experiment configuration
-run_phase11.py  robustness experiments (RQ7-RQ9)
+run_phase11.py  robustness, adaptive/semantic attackers, oracle, failure cases (RQ7-RQ9)
 inspect_run.py  query-by-query traces (history impact, Fig. 6)
 score_human_eval.py  scores blinded practitioner ratings (Phase 10)
 data/           frozen pilot lists; datasets are downloaded into data/raw/ (not included)
@@ -73,9 +76,9 @@ SMAH-CTI is CC BY-NC 4.0, AnnoCTR CC BY-SA 4.0. Both are verified by SHA-256 whe
 | `python run.py configs/phase9_full.yaml` | Figs. 1, 3–7, Tables 2–4, RQ1–RQ6 | ~6 min |
 | `python run.py configs/annoctr_full.yaml` | Table 5 (AnnoCTR) | ~8 min |
 | `foreach ($s in 14..17) { python run.py configs/seeds/seed$s.yaml }` | Table 5 (5 seeds) | ~6 min each |
-| `python run_phase11.py --run <phase9 run folder>` | Fig. 8, Table 6, RQ7–RQ9, Supplement S8 | ~4 min |
+| `python run_phase11.py --run <phase9 run folder>` | Fig. 8, Tables 6–7, RQ7–RQ9, Supplement S8 | ~6 min |
 | `python inspect_run.py history-impact` | Fig. 6 trace | ~3 min |
-| `python -m pytest` | 56 tests | ~3 min |
+| `python -m pytest` | 61 tests | ~3 min |
 
 Each run writes `experiments/runs/<time>_<name>/` with the configuration, a step-by-step log, every table
 and figure, and `decisions.jsonl`. To get the folder names in PowerShell:
@@ -130,7 +133,7 @@ python score_human_eval.py <phase10 run folder> rater1.csv rater2.csv
 | `results/annoctr_seed13/` | second corpus (`configs/annoctr_full.yaml`) |
 | `results/seeds/` | replications seeds 14–17 and the aggregated 5-seed table (`multiseed.csv`) |
 | `results/paper_figures/` | the paper's figures and the exact values they plot |
-| `results/robustness_phase11/` | RQ7–RQ9 (`run_phase11.py`) |
+| `results/robustness_phase11/` | RQ7–RQ9 (`run_phase11.py`): t11_1–t11_9 (v5), t11_10 no-abstention ablation, t11_11 adaptive attacker, t11_12 semantic attacker, t11_13 hindsight oracle, t11_14 failure cases (v6) |
 
 Table and figure names follow the phases in [METHOD.md](METHOD.md): `t9_1_main_comparison`,
 `t9_7_matched_privacy`, `t11_1_independent_attackers`, `t11_9_gateway_security`, and so on. Every figure has a

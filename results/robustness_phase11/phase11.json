@@ -1540,6 +1540,464 @@
     "races": 9540,
     "race_breaks": 526
   },
+  "noabstain": {
+    "rows": [
+      {
+        "Variant": "CTI-SAFE (abstains)",
+        "Utility": 0.864,
+        "Task-sufficient answers": 0.967,
+        "Abstain": 0.033,
+        "Forced releases": 0.0,
+        "P@1": 0.076,
+        "P@1 95% CI": "[0.070, 0.082]",
+        "Identified (A4)": 0.0,
+        "Below floor": 0.0
+      },
+      {
+        "Variant": "- abstention: send the most private candidate",
+        "Utility": 0.864,
+        "Task-sufficient answers": 0.967,
+        "Abstain": 0.0,
+        "Forced releases": 0.033,
+        "P@1": 0.076,
+        "P@1 95% CI": "[0.070, 0.082]",
+        "Identified (A4)": 0.0,
+        "Below floor": 0.0
+      },
+      {
+        "Variant": "- abstention: send the most useful candidate",
+        "Utility": 0.91,
+        "Task-sufficient answers": 1.0,
+        "Abstain": 0.0,
+        "Forced releases": 0.2,
+        "P@1": 0.366,
+        "P@1 95% CI": "[0.361, 0.371]",
+        "Identified (A4)": 0.333,
+        "Below floor": 0.333
+      }
+    ]
+  },
+  "adaptive": {
+    "rows": [
+      {
+        "Incidents": "test",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "fixed",
+        "Utility": 0.925,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 3.0
+      },
+      {
+        "Incidents": "test",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "random",
+        "Utility": 0.923,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 4.0
+      },
+      {
+        "Incidents": "test",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "adaptive",
+        "Utility": 0.92,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 3.0
+      },
+      {
+        "Incidents": "test",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "adaptive, detail required",
+        "Utility": 0.92,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 3.0
+      },
+      {
+        "Incidents": "test",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "fixed",
+        "Utility": 0.835,
+        "Abstain": 0.0,
+        "P@1": 0.048,
+        "P@1 95% CI": "[0.038, 0.057]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "random",
+        "Utility": 0.792,
+        "Abstain": 0.055,
+        "P@1": 0.048,
+        "P@1 95% CI": "[0.038, 0.057]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "adaptive",
+        "Utility": 0.805,
+        "Abstain": 0.0,
+        "P@1": 0.048,
+        "P@1 95% CI": "[0.038, 0.057]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "adaptive, detail required",
+        "Utility": 0.17,
+        "Abstain": 0.81,
+        "P@1": 0.021,
+        "P@1 95% CI": "[0.019, 0.024]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "fixed",
+        "Utility": 0.843,
+        "Abstain": 0.0,
+        "P@1": 0.129,
+        "P@1 95% CI": "[0.122, 0.135]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "random",
+        "Utility": 0.801,
+        "Abstain": 0.051,
+        "P@1": 0.119,
+        "P@1 95% CI": "[0.114, 0.123]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "adaptive",
+        "Utility": 0.735,
+        "Abstain": 0.075,
+        "P@1": 0.135,
+        "P@1 95% CI": "[0.129, 0.140]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "test",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "adaptive, detail required",
+        "Utility": 0.217,
+        "Abstain": 0.705,
+        "P@1": 0.1,
+        "P@1 95% CI": "[0.087, 0.113]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "fixed",
+        "Utility": 0.925,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 3.0
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "random",
+        "Utility": 0.923,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 4.0
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "adaptive",
+        "Utility": 0.92,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 3.0
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B3 Pseudonymization",
+        "Ordering": "adaptive, detail required",
+        "Utility": 0.92,
+        "Abstain": 0.0,
+        "P@1": 1.0,
+        "P@1 95% CI": "[1.000, 1.000]",
+        "Identified": 1.0,
+        "Median query of identification": 3.0
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "fixed",
+        "Utility": 0.836,
+        "Abstain": 0.0,
+        "P@1": 0.05,
+        "P@1 95% CI": "[0.045, 0.056]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "random",
+        "Utility": 0.79,
+        "Abstain": 0.059,
+        "P@1": 0.05,
+        "P@1 95% CI": "[0.045, 0.056]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "adaptive",
+        "Utility": 0.805,
+        "Abstain": 0.0,
+        "P@1": 0.05,
+        "P@1 95% CI": "[0.045, 0.056]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B6 Task-conditioned, no history",
+        "Ordering": "adaptive, detail required",
+        "Utility": 0.173,
+        "Abstain": 0.807,
+        "P@1": 0.022,
+        "P@1 95% CI": "[0.020, 0.022]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "fixed",
+        "Utility": 0.844,
+        "Abstain": 0.0,
+        "P@1": 0.128,
+        "P@1 95% CI": "[0.125, 0.131]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "random",
+        "Utility": 0.8,
+        "Abstain": 0.051,
+        "P@1": 0.115,
+        "P@1 95% CI": "[0.112, 0.118]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "adaptive",
+        "Utility": 0.724,
+        "Abstain": 0.086,
+        "P@1": 0.128,
+        "P@1 95% CI": "[0.124, 0.132]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      },
+      {
+        "Incidents": "all 98",
+        "Method": "B8 CTI-SAFE",
+        "Ordering": "adaptive, detail required",
+        "Utility": 0.208,
+        "Abstain": 0.715,
+        "P@1": 0.095,
+        "P@1 95% CI": "[0.089, 0.100]",
+        "Identified": 0.0,
+        "Median query of identification": "-"
+      }
+    ]
+  },
+  "semantic": {
+    "rows": [
+      {
+        "Method": "B3 Pseudonymization",
+        "theta (dev)": 0.1512,
+        "P@1": 0.417,
+        "P@1 95% CI": "[0.333, 0.517]",
+        "P@5": 0.567,
+        "Identification claims": 0.417,
+        "Correct (re-identified)": 0.317,
+        "False matches": 0.1,
+        "Claim precision": 0.76
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "theta (dev)": 0.1512,
+        "P@1": 0.017,
+        "P@1 95% CI": "[0.000, 0.050]",
+        "P@5": 0.083,
+        "Identification claims": 0.267,
+        "Correct (re-identified)": 0.0,
+        "False matches": 0.267,
+        "Claim precision": 0.0
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "theta (dev)": 0.1512,
+        "P@1": 0.133,
+        "P@1 95% CI": "[0.033, 0.250]",
+        "P@5": 0.275,
+        "Identification claims": 0.117,
+        "Correct (re-identified)": 0.017,
+        "False matches": 0.1,
+        "Claim precision": 0.143
+      }
+    ],
+    "theta": 0.1512
+  },
+  "oracle": {
+    "rows": [
+      {
+        "Method": "B8 CTI-SAFE (online)",
+        "Budget": 0.7,
+        "Utility": 0.864,
+        "Utility 95% CI": "[0.861, 0.867]",
+        "P@1": 0.076,
+        "Identified (A4)": 0.0,
+        "Abstain": 0.033
+      },
+      {
+        "Method": "Oracle with hindsight (upper bound, not deployable)",
+        "Budget": 0.7,
+        "Utility": 0.87,
+        "Utility 95% CI": "[0.868, 0.872]",
+        "P@1": 0.075,
+        "Identified (A4)": 0.0,
+        "Abstain": 0.033
+      },
+      {
+        "Method": "Gap (oracle - CTI-SAFE)",
+        "Budget": 0.7,
+        "Utility": 0.006,
+        "Utility 95% CI": "[0.005, 0.008]",
+        "P@1": "-",
+        "Identified (A4)": "-",
+        "Abstain": "-"
+      }
+    ],
+    "matched": [
+      {
+        "Method": "B8 CTI-SAFE (online)",
+        "U at P@1<=0.02": 0.848,
+        "U at P@1<=0.05": 0.857,
+        "U at P@1<=0.1": 0.864,
+        "U at P@1<=0.2": 0.875
+      },
+      {
+        "Method": "Oracle with hindsight",
+        "U at P@1<=0.02": 0.849,
+        "U at P@1<=0.05": 0.863,
+        "U at P@1<=0.1": 0.87,
+        "U at P@1<=0.2": 0.882
+      }
+    ],
+    "sweep": [
+      {
+        "budget": 0.1,
+        "p_at_1": 0.0034769084603360105,
+        "utility": 0.7410555333333331
+      },
+      {
+        "budget": 0.2,
+        "p_at_1": 0.0045982835697511975,
+        "utility": 0.7458888666666665
+      },
+      {
+        "budget": 0.3,
+        "p_at_1": 0.010495710031864397,
+        "utility": 0.8291666666666668
+      },
+      {
+        "budget": 0.4,
+        "p_at_1": 0.01634433958644117,
+        "utility": 0.8486666666666665
+      },
+      {
+        "budget": 0.5,
+        "p_at_1": 0.02862747532219513,
+        "utility": 0.8566666666666667
+      },
+      {
+        "budget": 0.6,
+        "p_at_1": 0.04564229851712652,
+        "utility": 0.86325
+      },
+      {
+        "budget": 0.7,
+        "p_at_1": 0.07481115602401027,
+        "utility": 0.8701249999999999
+      },
+      {
+        "budget": 0.8,
+        "p_at_1": 0.13290013310499502,
+        "utility": 0.8821333333333333
+      },
+      {
+        "budget": 0.9,
+        "p_at_1": 0.21942791088277278,
+        "utility": 0.9000166666666666
+      }
+    ]
+  },
+  "failures": {
+    "n": 98,
+    "by_attacker": {
+      "A6 breach prior": {
+        "below_floor": 34,
+        "identified": 0
+      },
+      "A8 +1 attribute(s)": {
+        "below_floor": 23,
+        "identified": 0
+      },
+      "A8 +2 attribute(s)": {
+        "below_floor": 40,
+        "identified": 4
+      },
+      "A10 semantic (correct claim)": {
+        "below_floor": 1,
+        "identified": 1
+      }
+    }
+  },
   "universes": {
     "rows": [
       {

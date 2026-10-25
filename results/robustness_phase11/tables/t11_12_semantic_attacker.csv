@@ -1,0 +1,4 @@
+Method,theta (dev),P@1,P@1 95% CI,P@5,Identification claims,Correct (re-identified),False matches,Claim precision
+B3 Pseudonymization,0.1512,0.417,"[0.333, 0.517]",0.567,0.417,0.317,0.1,0.76
+"B6 Task-conditioned, no history",0.1512,0.017,"[0.000, 0.050]",0.083,0.267,0.0,0.267,0.0
+B8 CTI-SAFE,0.1512,0.133,"[0.033, 0.250]",0.275,0.117,0.017,0.1,0.143

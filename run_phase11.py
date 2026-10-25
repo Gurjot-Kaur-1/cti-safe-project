@@ -24,7 +24,7 @@ from ctisafe import dataset, robustness
 from ctisafe.schemas import Incident, Org, Query
 
 ALL = ("attackers", "directory", "simulatable", "sensitivity", "tasks", "scope", "cv",
-       "universes", "security")
+       "universes", "security", "noabstain", "adaptive", "semantic", "oracle", "failures")
 
 
 def main() -> None:
