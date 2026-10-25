@@ -1,0 +1,38 @@
+# Phases 1-10 on SMAH-CTI with OpenAI models (real-LLM answers, LLM attacker, Presidio, LLM redactor)
+name: phase10_llm_openai
+description: Phases 1-10 on SMAH-CTI with OpenAI models (real-LLM answers, LLM attacker, Presidio, LLM redactor)
+seed: 13
+runs_dir: experiments/runs
+pipeline:
+  smah_dir: data/raw/SMAH-CTI
+  pilot_file: data/pilot.json
+  benchmark:
+    reports: all
+    out_dir: data/benchmark_full
+    n_orgs: 400
+    disclosure_rate: 0.4
+    min_single_clue: 5
+    min_moderate: 2
+    min_low: 10
+    max_attempts: 500
+  evaluation:
+    train_split: train
+    tune_split: dev
+    eval_split: test
+    budgets: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    e2_thresholds: [0.1, 0.2, 0.3, 0.5]
+    target_p1: 0.10
+    llm:                       # Phase 10 (needs OPENAI_API_KEY: see README.md, "Real-LLM experiments")
+      default:
+        backend: openai
+        model: gpt-4o-mini       # answerer, attacker and redactor
+        api_key_env: OPENAI_API_KEY
+        temperature: 0
+        max_tokens: 400
+      judge:
+        model: gpt-4o            # stronger judge; use gpt-4o-mini to save cost
+      cache_dir: experiments/llm_cache
+      workers: 8
+      max_incidents: null        # null = all 20 test incidents (600 queries)
+      methods: [B1, B3, B6, B8, B9, B10]
+      presidio: {spacy_model: en_core_web_lg}

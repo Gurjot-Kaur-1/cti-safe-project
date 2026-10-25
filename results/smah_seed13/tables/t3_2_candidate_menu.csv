@@ -1,0 +1,11 @@
+Candidate,Count,Share of queries (%)
+orig,2940,100.0
+pseudo,2940,100.0
+gen,2940,100.0
+redact,2940,100.0
+tc-fine-keep,0,0.0
+tc-fine-step,1176,40.0
+tc-fine-drop,784,26.7
+tc-suff-keep,686,23.3
+tc-suff-step,392,13.3
+tc-suff-drop,196,6.7

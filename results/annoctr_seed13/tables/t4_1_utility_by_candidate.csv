@@ -1,0 +1,10 @@
+Candidate,Mean U,Min U,Task-sufficient (%),Queries
+orig,1.0,1.0,100.0,3360
+pseudo,0.917,0.74,100.0,3360
+gen,0.696,0.24,86.7,3360
+redact,0.606,0.0,56.7,3360
+tc-fine-step,0.813,0.64,100.0,1344
+tc-fine-drop,0.732,0.64,100.0,896
+tc-suff-keep,0.634,0.58,100.0,784
+tc-suff-step,0.561,0.53,100.0,448
+tc-suff-drop,0.48,0.48,100.0,224

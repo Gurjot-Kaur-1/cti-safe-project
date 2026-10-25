@@ -1,0 +1,13 @@
+Field,Pattern-only precision,Pattern-only recall,Pattern+registry precision,Pattern+registry recall,Support
+victim org,1.0,0.0,1.0,1.0,294
+host,1.0,1.0,1.0,1.0,882
+internal ip,1.0,1.0,1.0,1.0,588
+account,1.0,1.0,1.0,1.0,294
+incident id,1.0,1.0,1.0,1.0,588
+relationship,1.0,1.0,1.0,1.0,294
+industry,1.0,0.0,0.9877,1.0,882
+region,1.0,0.0,1.0,1.0,392
+size,1.0,0.0,1.0,1.0,392
+business unit,1.0,0.0,1.0,1.0,392
+incident time,1.0,1.0,1.0,1.0,98
+all,1.0,0.5385,0.9978,1.0,5096

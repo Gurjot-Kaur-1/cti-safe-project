@@ -1,0 +1,31 @@
+Method,Task,Queries,Answered (task-sufficient),Abstain,Mean utility
+"B5 History, fixed ladder",attack behavior,60,1.0,0.0,0.933
+"B5 History, fixed ladder",indicator analysis,60,1.0,0.0,0.967
+"B5 History, fixed ladder",attack mapping,60,1.0,0.0,1.0
+"B5 History, fixed ladder",affected systems,60,1.0,0.0,0.758
+"B5 History, fixed ladder",timeline,60,0.667,0.333,0.6
+"B5 History, fixed ladder",account activity,60,1.0,0.0,0.738
+"B5 History, fixed ladder",infra correlation,60,1.0,0.0,0.84
+"B5 History, fixed ladder",incident summary,60,1.0,0.0,0.95
+"B5 History, fixed ladder",campaign comparison,60,1.0,0.0,0.9
+"B5 History, fixed ladder",final assessment,60,0.483,0.517,0.463
+"B6 Task-conditioned, no history",attack behavior,60,1.0,0.0,0.933
+"B6 Task-conditioned, no history",indicator analysis,60,1.0,0.0,0.856
+"B6 Task-conditioned, no history",attack mapping,60,1.0,0.0,1.0
+"B6 Task-conditioned, no history",affected systems,60,1.0,0.0,0.737
+"B6 Task-conditioned, no history",timeline,60,0.667,0.333,0.6
+"B6 Task-conditioned, no history",account activity,60,1.0,0.0,0.837
+"B6 Task-conditioned, no history",infra correlation,60,1.0,0.0,0.84
+"B6 Task-conditioned, no history",incident summary,60,1.0,0.0,0.833
+"B6 Task-conditioned, no history",campaign comparison,60,1.0,0.0,1.0
+"B6 Task-conditioned, no history",final assessment,60,0.0,1.0,0.0
+B8 CTI-SAFE,attack behavior,60,1.0,0.0,0.933
+B8 CTI-SAFE,indicator analysis,60,1.0,0.0,0.967
+B8 CTI-SAFE,attack mapping,60,1.0,0.0,1.0
+B8 CTI-SAFE,affected systems,60,1.0,0.0,0.771
+B8 CTI-SAFE,timeline,60,0.667,0.333,0.6
+B8 CTI-SAFE,account activity,60,1.0,0.0,0.788
+B8 CTI-SAFE,infra correlation,60,1.0,0.0,0.84
+B8 CTI-SAFE,incident summary,60,1.0,0.0,0.95
+B8 CTI-SAFE,campaign comparison,60,1.0,0.0,0.9
+B8 CTI-SAFE,final assessment,60,1.0,0.0,0.891

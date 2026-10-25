@@ -1,0 +1,7 @@
+variant,utility,p_at_1
+CTI-SAFE (B8),0.864,0.076
+"- history (E1, same budget)",0.911,0.392
+- task conditioning,0.815,0.071
+- cumulative budget (marginal cap only),0.85,0.157
+- attack-based estimator (E2),0.875,0.167
+- hard identifier rule,0.936,0.537

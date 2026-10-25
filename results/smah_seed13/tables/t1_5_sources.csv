@@ -1,0 +1,6 @@
+Source,Reports,Sentences,Relevant,Relevant (%),Entities
+mitre,27,3766,1803,47.9,6831
+crowdstrike,12,2564,670,26.1,2432
+mandiant,18,2251,727,32.3,2755
+aptnotes,21,2106,526,25.0,1540
+sentinel,22,1617,576,35.6,1929

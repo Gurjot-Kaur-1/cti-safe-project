@@ -1,0 +1,4 @@
+Method,U at P@1<=0.02,U at P@1<=0.05,U at P@1<=0.1,U at P@1<=0.2
+"B5 History, fixed ladder",0.775,0.798,0.818,0.876
+"B6 Task-conditioned, no history",0.743,0.764,0.764,0.862
+B8 CTI-SAFE,0.847,0.857,0.865,0.887

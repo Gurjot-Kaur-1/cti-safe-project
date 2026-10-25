@@ -1,0 +1,31 @@
+estimator,bin,mean_predicted,observed_rate,n
+E1 independent,0,0.0,0.0,2079
+E1 independent,2,0.2274,0.0,1727
+E1 independent,3,0.3455,0.0889,495
+E1 independent,5,0.5614,0.5551,454
+E1 independent,6,0.6266,0.5232,151
+E1 independent,7,0.7365,0.0,10
+E1 independent,8,0.8527,0.9333,15
+E1 independent,9,1.0,1.0,19
+Additive (naive),0,0.0,0.0,2079
+Additive (naive),2,0.2274,0.0,792
+Additive (naive),3,0.3561,0.0,276
+Additive (naive),4,0.4522,0.0,420
+Additive (naive),5,0.5488,0.0,278
+Additive (naive),6,0.6536,0.0,241
+Additive (naive),7,0.7381,0.0331,121
+Additive (naive),8,0.8544,0.0,89
+Additive (naive),9,0.9936,0.6177,654
+E2 history features,0,0.0015,0.0013,4488
+E2 history features,4,0.4066,0.5758,66
+E2 history features,7,0.7755,0.7879,66
+E2 history features,9,0.9729,0.9455,330
+E3 attack-based,0,0.0,0.0,2079
+E3 attack-based,2,0.2274,0.0,1089
+E3 attack-based,3,0.3539,0.0,258
+E3 attack-based,4,0.4432,0.0,264
+E3 attack-based,5,0.5439,0.0,379
+E3 attack-based,6,0.6449,0.0,245
+E3 attack-based,7,0.7379,0.0,111
+E3 attack-based,8,0.8548,0.0,117
+E3 attack-based,9,1.0,1.0,408

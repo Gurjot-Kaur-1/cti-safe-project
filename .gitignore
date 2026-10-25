@@ -1,0 +1,18 @@
+# Benchmark answer key and generated benchmarks: created locally, never committed
+data/private_manifest/
+data/benchmark*/
+data/raw/
+
+# Run outputs (the runs reported in the paper are in results/)
+experiments/
+
+# Secrets
+.env
+*.key
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+

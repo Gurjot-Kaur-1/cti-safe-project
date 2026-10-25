@@ -1,0 +1,5 @@
+Split,Incidents,Sequences,Queries,Protected targets
+train,63,189,1890,504
+dev,16,48,480,128
+test,33,99,990,264
+total,112,336,3360,896

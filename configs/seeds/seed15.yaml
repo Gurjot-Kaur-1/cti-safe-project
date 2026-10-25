@@ -1,0 +1,24 @@
+# Phases 3-9 on the FULL benchmark (98 usable reports): the paper's results.
+name: replicate_seed15
+description: Full evaluation, tuned on dev, reported once on test
+seed: 15
+runs_dir: experiments/runs
+pipeline:
+  smah_dir: data/raw/SMAH-CTI
+  pilot_file: data/pilot.json
+  benchmark:
+    reports: all
+    out_dir: data/benchmark_seed15
+    n_orgs: 400
+    disclosure_rate: 0.4
+    min_single_clue: 5
+    min_moderate: 2
+    min_low: 10
+    max_attempts: 500
+  evaluation:
+    train_split: train
+    tune_split: dev
+    eval_split: test
+    budgets: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    e2_thresholds: [0.1, 0.2, 0.3, 0.5]
+    target_p1: 0.10

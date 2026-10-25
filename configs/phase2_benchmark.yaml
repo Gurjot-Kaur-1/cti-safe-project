@@ -1,0 +1,17 @@
+# Phase 2: build the synthetic sequential-disclosure benchmark on the pilot reports.
+name: phase2_benchmark
+description: Fictional universe, incidents, 3 query sequences per incident, answer key, gold labels
+seed: 13
+runs_dir: experiments/runs
+pipeline:
+  smah_dir: data/raw/SMAH-CTI
+  pilot_file: data/pilot.json
+  benchmark:
+    reports: pilot          # pilot (20 reports) now; "all" (98 usable reports) after week 12
+    out_dir: data/benchmark
+    n_orgs: 400             # public universe size (400 also supports reports: all)
+    disclosure_rate: 0.4    # share of orgs with a public breach notice in 2026
+    min_single_clue: 5      # each high-risk clue alone must leave >= 5 candidate orgs
+    min_moderate: 2         # moderate sequences must leave >= 2 candidates (never unique)
+    min_low: 10             # low sequences must leave >= 10 candidates
+    max_attempts: 500       # victim draws per incident before giving up

@@ -1,0 +1,5 @@
+Test,E1 independent,Additive (naive),E3 attack-based,E2 history features
+Complementarity: combination of individually-safe clues flagged (R > 0.7),0.0,1.0,1.0,1.0
+Redundancy: extra risk of repeating a released clue (dL),0.346,0.346,0.0,-
+"Order: cumulative risk after the date clue, released first",0.571,-,0.571,-
+"Order: cumulative risk after the same date clue, released after sector + country",0.571,-,0.975,-

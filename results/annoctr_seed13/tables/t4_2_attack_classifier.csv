@@ -1,0 +1,7 @@
+Evaluation set,Items,Micro-F1,Macro-F1
+AnnoCTR dev sentences,334,0.5256,0.2043
+AnnoCTR test sentences,742,0.5724,0.3465
+Q3 queries released as 'orig',99,0.6061,0.263
+Q3 queries released as 'pseudo',99,0.6061,0.263
+Q3 queries released as 'gen',99,0.6061,0.263
+Q3 queries released as 'redact',99,0.6061,0.263

@@ -1,0 +1,7 @@
+Method,U at P@1<=0.02,U at P@1<=0.05,U at P@1<=0.1,U at P@1<=0.2
+"B5 History, fixed ladder",0.776,0.798,0.815,0.843
+"B6 Task-conditioned, no history",0.741,0.764,0.764,0.861
+B12 CAMP-style cumulative trigger,0.803,0.803,0.81,0.81
+B13 PlanTwin-style additive budget,0.827,0.851,0.851,0.87
+B8 CTI-SAFE,0.848,0.857,0.864,0.875
+B11 Simulatable CTI-SAFE (ours),0.848,0.855,0.863,0.873

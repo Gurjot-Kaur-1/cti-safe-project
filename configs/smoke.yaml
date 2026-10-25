@@ -1,0 +1,6 @@
+# Smoke test: runs every pipeline stage as a no-op. Must always pass.
+name: smoke
+description: Phase 0 skeleton check
+seed: 13
+runs_dir: experiments/runs
+pipeline: {}

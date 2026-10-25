@@ -1,0 +1,26 @@
+{
+  "train": [
+    "08_aptnotes_report",
+    "23_mandiant_report",
+    "28_mandiant_report",
+    "34_mandiant_report",
+    "49_crowdstrike_report",
+    "51_crowdstrike_report",
+    "60_SentinelOne_report",
+    "61_SentinelOne_report",
+    "80_mitre_report",
+    "83_mitre_report",
+    "86_mitre_report",
+    "92_mitre_report",
+    "93_mitre_report",
+    "95_mitre_report",
+    "96_mitre_report"
+  ],
+  "dev": [
+    "10_aptnotes_report",
+    "29_mandiant_report",
+    "46_crowdstrike_report",
+    "81_mitre_report",
+    "97_mitre_report"
+  ]
+}

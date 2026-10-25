@@ -1,0 +1,10 @@
+candidate,mean_utility
+orig,1.0
+pseudo,0.917
+gen,0.696
+redact,0.606
+tc-fine-step,0.8133
+tc-fine-drop,0.7325
+tc-suff-keep,0.6336
+tc-suff-step,0.5613
+tc-suff-drop,0.48

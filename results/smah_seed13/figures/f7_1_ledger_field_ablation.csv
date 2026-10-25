@@ -1,0 +1,9 @@
+ledger,decision_agreement,p_at_1,bytes_per_release
+Full-history (B7),1.0,0.076,173.7
+Compact,1.0,0.076,128.2
+Protected compact (B8),1.0,0.076,224.2
+Compact without industry,0.835,0.229,122.0
+Compact without region,0.9183,0.194,128.3
+Compact without size,1.0,0.076,128.3
+Compact without business unit,0.9783,0.103,128.2
+Compact without incident time,1.0,0.076,128.2

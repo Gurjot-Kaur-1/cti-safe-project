@@ -1,0 +1,1723 @@
+{
+  "attackers": {
+    "B3|A3 linkage (reference)": {
+      "Method": "B3 Pseudonymization",
+      "Utility": 0.917,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.392,
+      "P@1 95% CI": "[0.385, 0.399]",
+      "P@5": 0.612,
+      "Identified": 0.333,
+      "Below floor": 0.517,
+      "Victim excluded (FN)": 0.0
+    },
+    "B3|A4 + naming convention": {
+      "Method": "B3 Pseudonymization",
+      "Utility": 0.917,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.392,
+      "P@1 95% CI": "[0.385, 0.399]",
+      "P@5": 0.612,
+      "Identified": 0.333,
+      "Below floor": 0.517,
+      "Victim excluded (FN)": 0.0
+    },
+    "B3|A8 side info, 1 attribute": {
+      "Method": "B3 Pseudonymization",
+      "Utility": 0.917,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.438,
+      "P@1 95% CI": "[0.420, 0.458]",
+      "P@5": 0.696,
+      "Identified": 0.333,
+      "Below floor": 0.617,
+      "Victim excluded (FN)": 0.0
+    },
+    "B3|A8 side info, 2 attributes": {
+      "Method": "B3 Pseudonymization",
+      "Utility": 0.917,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.504,
+      "P@1 95% CI": "[0.479, 0.534]",
+      "P@5": 0.859,
+      "Identified": 0.35,
+      "Below floor": 0.75,
+      "Victim excluded (FN)": 0.0
+    },
+    "B3|A6 Bayesian + breach prior": {
+      "Method": "B3 Pseudonymization",
+      "Utility": 0.917,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.486,
+      "P@1 95% CI": "[0.456, 0.523]",
+      "P@5": 0.701,
+      "Identified": 0.367,
+      "Below floor": 0.667,
+      "Victim excluded (FN)": 0.0
+    },
+    "B3|A7 lexical, own extractor": {
+      "Method": "B3 Pseudonymization",
+      "Utility": 0.917,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.36,
+      "P@1 95% CI": "[0.337, 0.378]",
+      "P@5": 0.502,
+      "Identified": 0.317,
+      "Below floor": 0.433,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A3 linkage (reference)": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.027,
+      "P@1 95% CI": "[0.022, 0.032]",
+      "P@5": 0.133,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A4 + naming convention": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.027,
+      "P@1 95% CI": "[0.022, 0.032]",
+      "P@5": 0.133,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A8 side info, 1 attribute": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.121,
+      "P@1 95% CI": "[0.082, 0.170]",
+      "P@5": 0.38,
+      "Identified": 0.033,
+      "Below floor": 0.2,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A8 side info, 2 attributes": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.195,
+      "P@1 95% CI": "[0.155, 0.239]",
+      "P@5": 0.622,
+      "Identified": 0.033,
+      "Below floor": 0.417,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A9 white-box minimality": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A9 white-box minimality",
+      "P@1": 0.036,
+      "P@1 95% CI": "[0.031, 0.040]",
+      "P@5": 0.179,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A6 Bayesian + breach prior": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.069,
+      "P@1 95% CI": "[0.055, 0.086]",
+      "P@5": 0.331,
+      "Identified": 0.0,
+      "Below floor": 0.1,
+      "Victim excluded (FN)": 0.0
+    },
+    "B6|A7 lexical, own extractor": {
+      "Method": "B6 Task-aware, no history",
+      "Utility": 0.764,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.027,
+      "P@1 95% CI": "[0.021, 0.034]",
+      "P@5": 0.136,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A3 linkage (reference)": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.076,
+      "P@1 95% CI": "[0.070, 0.082]",
+      "P@5": 0.379,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A4 + naming convention": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.076,
+      "P@1 95% CI": "[0.070, 0.082]",
+      "P@5": 0.379,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A8 side info, 1 attribute": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.158,
+      "P@1 95% CI": "[0.128, 0.191]",
+      "P@5": 0.591,
+      "Identified": 0.0,
+      "Below floor": 0.383,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A8 side info, 2 attributes": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.287,
+      "P@1 95% CI": "[0.241, 0.338]",
+      "P@5": 0.818,
+      "Identified": 0.067,
+      "Below floor": 0.667,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A9 white-box minimality": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A9 white-box minimality",
+      "P@1": 0.091,
+      "P@1 95% CI": "[0.082, 0.102]",
+      "P@5": 0.432,
+      "Identified": 0.0,
+      "Below floor": 0.083,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A6 Bayesian + breach prior": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.181,
+      "P@1 95% CI": "[0.158, 0.208]",
+      "P@5": 0.657,
+      "Identified": 0.0,
+      "Below floor": 0.567,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8|A7 lexical, own extractor": {
+      "Method": "B8 CTI-SAFE (B=0.7)",
+      "Utility": 0.864,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.05,
+      "P@1 95% CI": "[0.040, 0.061]",
+      "P@5": 0.25,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A3 linkage (reference)": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.03,
+      "P@1 95% CI": "[0.028, 0.031]",
+      "P@5": 0.148,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A4 + naming convention": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.03,
+      "P@1 95% CI": "[0.028, 0.031]",
+      "P@5": 0.148,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A8 side info, 1 attribute": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.091,
+      "P@1 95% CI": "[0.077, 0.106]",
+      "P@5": 0.416,
+      "Identified": 0.0,
+      "Below floor": 0.667,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A8 side info, 2 attributes": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.227,
+      "P@1 95% CI": "[0.187, 0.274]",
+      "P@5": 0.795,
+      "Identified": 0.033,
+      "Below floor": 0.967,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A9 white-box minimality": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A9 white-box minimality",
+      "P@1": 0.034,
+      "P@1 95% CI": "[0.031, 0.039]",
+      "P@5": 0.171,
+      "Identified": 0.0,
+      "Below floor": 0.1,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A6 Bayesian + breach prior": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.079,
+      "P@1 95% CI": "[0.073, 0.084]",
+      "P@5": 0.393,
+      "Identified": 0.0,
+      "Below floor": 0.667,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.5|A7 lexical, own extractor": {
+      "Method": "B8 CTI-SAFE, margin (B=0.5)",
+      "Utility": 0.852,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.019,
+      "P@1 95% CI": "[0.015, 0.024]",
+      "P@5": 0.097,
+      "Identified": 0.0,
+      "Below floor": 0.017,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A3 linkage (reference)": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.017,
+      "P@1 95% CI": "[0.016, 0.017]",
+      "P@5": 0.084,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A4 + naming convention": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.017,
+      "P@1 95% CI": "[0.016, 0.017]",
+      "P@5": 0.084,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A8 side info, 1 attribute": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.061,
+      "P@1 95% CI": "[0.053, 0.070]",
+      "P@5": 0.305,
+      "Identified": 0.0,
+      "Below floor": 0.733,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A8 side info, 2 attributes": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.186,
+      "P@1 95% CI": "[0.145, 0.236]",
+      "P@5": 0.689,
+      "Identified": 0.033,
+      "Below floor": 1.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A9 white-box minimality": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A9 white-box minimality",
+      "P@1": 0.02,
+      "P@1 95% CI": "[0.019, 0.021]",
+      "P@5": 0.1,
+      "Identified": 0.0,
+      "Below floor": 0.167,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A6 Bayesian + breach prior": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.044,
+      "P@1 95% CI": "[0.041, 0.048]",
+      "P@5": 0.221,
+      "Identified": 0.0,
+      "Below floor": 0.783,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8@0.4|A7 lexical, own extractor": {
+      "Method": "B8 CTI-SAFE, margin (B=0.4)",
+      "Utility": 0.848,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.011,
+      "P@1 95% CI": "[0.008, 0.014]",
+      "P@5": 0.055,
+      "Identified": 0.0,
+      "Below floor": 0.017,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A3 linkage (reference)": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.037,
+      "P@1 95% CI": "[0.034, 0.040]",
+      "P@5": 0.185,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A4 + naming convention": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.037,
+      "P@1 95% CI": "[0.034, 0.040]",
+      "P@5": 0.185,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A8 side info, 1 attribute": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.097,
+      "P@1 95% CI": "[0.085, 0.109]",
+      "P@5": 0.458,
+      "Identified": 0.0,
+      "Below floor": 0.167,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A8 side info, 2 attributes": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.243,
+      "P@1 95% CI": "[0.196, 0.297]",
+      "P@5": 0.801,
+      "Identified": 0.05,
+      "Below floor": 0.65,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A9 white-box minimality": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A9 white-box minimality",
+      "P@1": 0.045,
+      "P@1 95% CI": "[0.040, 0.051]",
+      "P@5": 0.226,
+      "Identified": 0.0,
+      "Below floor": 0.033,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A6 Bayesian + breach prior": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.089,
+      "P@1 95% CI": "[0.085, 0.093]",
+      "P@5": 0.445,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B8p|A7 lexical, own extractor": {
+      "Method": "B8 CTI-SAFE, prior-aware E3 (B=0.7)",
+      "Utility": 0.854,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.025,
+      "P@1 95% CI": "[0.019, 0.032]",
+      "P@5": 0.13,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A3 linkage (reference)": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A3 linkage (reference)",
+      "P@1": 0.051,
+      "P@1 95% CI": "[0.047, 0.055]",
+      "P@5": 0.254,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A4 + naming convention": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A4 + naming convention",
+      "P@1": 0.051,
+      "P@1 95% CI": "[0.047, 0.055]",
+      "P@5": 0.254,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A8 side info, 1 attribute": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A8 side info, 1 attribute",
+      "P@1": 0.12,
+      "P@1 95% CI": "[0.100, 0.138]",
+      "P@5": 0.54,
+      "Identified": 0.0,
+      "Below floor": 0.317,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A8 side info, 2 attributes": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A8 side info, 2 attributes",
+      "P@1": 0.289,
+      "P@1 95% CI": "[0.239, 0.345]",
+      "P@5": 0.811,
+      "Identified": 0.083,
+      "Below floor": 0.65,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A9 white-box minimality": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A9 white-box minimality",
+      "P@1": 0.051,
+      "P@1 95% CI": "[0.047, 0.055]",
+      "P@5": 0.254,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A6 Bayesian + breach prior": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A6 Bayesian + breach prior",
+      "P@1": 0.132,
+      "P@1 95% CI": "[0.115, 0.149]",
+      "P@5": 0.567,
+      "Identified": 0.0,
+      "Below floor": 0.317,
+      "Victim excluded (FN)": 0.0
+    },
+    "B11|A7 lexical, own extractor": {
+      "Method": "B11 Simulatable CTI-SAFE (B=0.7)",
+      "Utility": 0.857,
+      "Attacker": "A7 lexical, own extractor",
+      "P@1": 0.032,
+      "P@1 95% CI": "[0.026, 0.038]",
+      "P@5": 0.159,
+      "Identified": 0.0,
+      "Below floor": 0.0,
+      "Victim excluded (FN)": 0.0
+    }
+  },
+  "directory": {
+    "rows": [
+      {
+        "Gateway directory": "Exact directory (paper setting)",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.864,
+        "P@1 (true directory)": 0.076,
+        "P@1 95% CI": "[0.070, 0.082]",
+        "Identified": 0.0,
+        "Floor violated": 0.0
+      },
+      {
+        "Gateway directory": "Exact directory (paper setting)",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.857,
+        "P@1 (true directory)": 0.045,
+        "P@1 95% CI": "[0.043, 0.048]",
+        "Identified": 0.0,
+        "Floor violated": 0.0
+      },
+      {
+        "Gateway directory": "Stale: 5% of records wrong",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.864,
+        "P@1 (true directory)": 0.077,
+        "P@1 95% CI": "[0.071, 0.084]",
+        "Identified": 0.0,
+        "Floor violated": 0.033
+      },
+      {
+        "Gateway directory": "Stale: 5% of records wrong",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.857,
+        "P@1 (true directory)": 0.045,
+        "P@1 95% CI": "[0.043, 0.048]",
+        "Identified": 0.0,
+        "Floor violated": 0.0
+      },
+      {
+        "Gateway directory": "Stale: 10% of records wrong",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.864,
+        "P@1 (true directory)": 0.077,
+        "P@1 95% CI": "[0.070, 0.084]",
+        "Identified": 0.0,
+        "Floor violated": 0.067
+      },
+      {
+        "Gateway directory": "Stale: 10% of records wrong",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.857,
+        "P@1 (true directory)": 0.046,
+        "P@1 95% CI": "[0.043, 0.049]",
+        "Identified": 0.0,
+        "Floor violated": 0.033
+      },
+      {
+        "Gateway directory": "Stale: 20% of records wrong",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.863,
+        "P@1 (true directory)": 0.076,
+        "P@1 95% CI": "[0.068, 0.084]",
+        "Identified": 0.0,
+        "Floor violated": 0.083
+      },
+      {
+        "Gateway directory": "Stale: 20% of records wrong",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.858,
+        "P@1 (true directory)": 0.049,
+        "P@1 95% CI": "[0.045, 0.054]",
+        "Identified": 0.0,
+        "Floor violated": 0.1
+      },
+      {
+        "Gateway directory": "Padded: +10% defunct records",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.865,
+        "P@1 (true directory)": 0.082,
+        "P@1 95% CI": "[0.074, 0.090]",
+        "Identified": 0.0,
+        "Floor violated": 0.1
+      },
+      {
+        "Gateway directory": "Padded: +10% defunct records",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.856,
+        "P@1 (true directory)": 0.045,
+        "P@1 95% CI": "[0.043, 0.047]",
+        "Identified": 0.0,
+        "Floor violated": 0.017
+      },
+      {
+        "Gateway directory": "Padded: +25% defunct records",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.87,
+        "P@1 (true directory)": 0.102,
+        "P@1 95% CI": "[0.090, 0.114]",
+        "Identified": 0.0,
+        "Floor violated": 0.25
+      },
+      {
+        "Gateway directory": "Padded: +25% defunct records",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.858,
+        "P@1 (true directory)": 0.048,
+        "P@1 95% CI": "[0.044, 0.051]",
+        "Identified": 0.0,
+        "Floor violated": 0.067
+      },
+      {
+        "Gateway directory": "Padded: +50% defunct records",
+        "Budget B": 0.7,
+        "Floor": 6.0,
+        "Utility": 0.872,
+        "P@1 (true directory)": 0.11,
+        "P@1 95% CI": "[0.100, 0.119]",
+        "Identified": 0.0,
+        "Floor violated": 0.367
+      },
+      {
+        "Gateway directory": "Padded: +50% defunct records",
+        "Budget B": 0.6,
+        "Floor": 11.0,
+        "Utility": 0.859,
+        "P@1 (true directory)": 0.056,
+        "P@1 95% CI": "[0.051, 0.062]",
+        "Identified": 0.0,
+        "Floor violated": 0.233
+      }
+    ]
+  },
+  "simulatable": {
+    "rows": [
+      {
+        "Method": "B5 History, fixed ladder",
+        "U at P@1<=0.02": 0.776,
+        "U at P@1<=0.05": 0.798,
+        "U at P@1<=0.1": 0.815,
+        "U at P@1<=0.2": 0.843
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "U at P@1<=0.02": 0.741,
+        "U at P@1<=0.05": 0.764,
+        "U at P@1<=0.1": 0.764,
+        "U at P@1<=0.2": 0.861
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "U at P@1<=0.02": 0.803,
+        "U at P@1<=0.05": 0.803,
+        "U at P@1<=0.1": 0.81,
+        "U at P@1<=0.2": 0.81
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "U at P@1<=0.02": 0.827,
+        "U at P@1<=0.05": 0.851,
+        "U at P@1<=0.1": 0.851,
+        "U at P@1<=0.2": 0.87
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "U at P@1<=0.02": 0.848,
+        "U at P@1<=0.05": 0.857,
+        "U at P@1<=0.1": 0.864,
+        "U at P@1<=0.2": 0.875
+      },
+      {
+        "Method": "B11 Simulatable CTI-SAFE (ours)",
+        "U at P@1<=0.02": 0.848,
+        "U at P@1<=0.05": 0.855,
+        "U at P@1<=0.1": 0.863,
+        "U at P@1<=0.2": 0.873
+      }
+    ],
+    "sweeps": [
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 0.5,
+        "P@1": 0.013,
+        "Utility": 0.803,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 1.0,
+        "P@1": 0.056,
+        "Utility": 0.81,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 1.5,
+        "P@1": 0.056,
+        "Utility": 0.81,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 2.0,
+        "P@1": 0.321,
+        "Utility": 0.846,
+        "Identified": 0.267
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 2.5,
+        "P@1": 0.358,
+        "Utility": 0.877,
+        "Identified": 0.267
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 3.0,
+        "P@1": 0.383,
+        "Utility": 0.887,
+        "Identified": 0.317
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 3.5,
+        "P@1": 0.383,
+        "Utility": 0.887,
+        "Identified": 0.317
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 4.0,
+        "P@1": 0.392,
+        "Utility": 0.917,
+        "Identified": 0.333
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "Parameter": 5.0,
+        "P@1": 0.392,
+        "Utility": 0.917,
+        "Identified": 0.333
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 0.25,
+        "P@1": 0.01,
+        "Utility": 0.827,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 0.5,
+        "P@1": 0.029,
+        "Utility": 0.851,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 0.75,
+        "P@1": 0.115,
+        "Utility": 0.87,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 1.0,
+        "P@1": 0.212,
+        "Utility": 0.88,
+        "Identified": 0.05
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 1.25,
+        "P@1": 0.347,
+        "Utility": 0.895,
+        "Identified": 0.25
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 1.5,
+        "P@1": 0.383,
+        "Utility": 0.905,
+        "Identified": 0.317
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 1.75,
+        "P@1": 0.392,
+        "Utility": 0.917,
+        "Identified": 0.333
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 2.0,
+        "P@1": 0.392,
+        "Utility": 0.917,
+        "Identified": 0.333
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "Parameter": 2.5,
+        "P@1": 0.392,
+        "Utility": 0.917,
+        "Identified": 0.333
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger (dev-tuned)",
+        "Parameter": 1.5,
+        "P@1": 0.056,
+        "Utility": 0.81,
+        "Identified": 0.0
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget (dev-tuned)",
+        "Parameter": 0.5,
+        "P@1": 0.029,
+        "Utility": 0.851,
+        "Identified": 0.0
+      }
+    ]
+  },
+  "sensitivity": {
+    "rows": [
+      {
+        "alpha": 0.6,
+        "tau": 0.5,
+        "U_min": 0.3,
+        "B8 U@0.05": 0.798,
+        "Best other U@0.05": 0.753,
+        "B8 margin@0.05": 0.045,
+        "B8 U@0.1": 0.812,
+        "Best other U@0.1": 0.771,
+        "B8 margin@0.1": 0.041
+      },
+      {
+        "alpha": 0.6,
+        "tau": 0.6,
+        "U_min": 0.36,
+        "B8 U@0.05": 0.807,
+        "Best other U@0.05": 0.763,
+        "B8 margin@0.05": 0.044,
+        "B8 U@0.1": 0.821,
+        "Best other U@0.1": 0.781,
+        "B8 margin@0.1": 0.04
+      },
+      {
+        "alpha": 0.6,
+        "tau": 0.7,
+        "U_min": 0.42,
+        "B8 U@0.05": 0.816,
+        "Best other U@0.05": 0.773,
+        "B8 margin@0.05": 0.043,
+        "B8 U@0.1": 0.83,
+        "Best other U@0.1": 0.791,
+        "B8 margin@0.1": 0.039
+      },
+      {
+        "alpha": 0.7,
+        "tau": 0.5,
+        "U_min": 0.35,
+        "B8 U@0.05": 0.822,
+        "Best other U@0.05": 0.769,
+        "B8 margin@0.05": 0.053,
+        "B8 U@0.1": 0.832,
+        "Best other U@0.1": 0.786,
+        "B8 margin@0.1": 0.046
+      },
+      {
+        "alpha": 0.7,
+        "tau": 0.6,
+        "U_min": 0.42,
+        "B8 U@0.05": 0.832,
+        "Best other U@0.05": 0.781,
+        "B8 margin@0.05": 0.051,
+        "B8 U@0.1": 0.843,
+        "Best other U@0.1": 0.798,
+        "B8 margin@0.1": 0.045
+      },
+      {
+        "alpha": 0.7,
+        "tau": 0.7,
+        "U_min": 0.49,
+        "B8 U@0.05": 0.843,
+        "Best other U@0.05": 0.792,
+        "B8 margin@0.05": 0.05,
+        "B8 U@0.1": 0.853,
+        "Best other U@0.1": 0.81,
+        "B8 margin@0.1": 0.043
+      },
+      {
+        "alpha": 0.8,
+        "tau": 0.5,
+        "U_min": 0.4,
+        "B8 U@0.05": 0.845,
+        "Best other U@0.05": 0.785,
+        "B8 margin@0.05": 0.06,
+        "B8 U@0.1": 0.852,
+        "Best other U@0.1": 0.802,
+        "B8 margin@0.1": 0.05
+      },
+      {
+        "alpha": 0.8,
+        "tau": 0.6,
+        "U_min": 0.48,
+        "B8 U@0.05": 0.857,
+        "Best other U@0.05": 0.798,
+        "B8 margin@0.05": 0.059,
+        "B8 U@0.1": 0.864,
+        "Best other U@0.1": 0.815,
+        "B8 margin@0.1": 0.049
+      },
+      {
+        "alpha": 0.8,
+        "tau": 0.7,
+        "U_min": 0.56,
+        "B8 U@0.05": 0.869,
+        "Best other U@0.05": 0.812,
+        "B8 margin@0.05": 0.057,
+        "B8 U@0.1": 0.876,
+        "Best other U@0.1": 0.828,
+        "B8 margin@0.1": 0.048
+      },
+      {
+        "alpha": 0.9,
+        "tau": 0.5,
+        "U_min": 0.45,
+        "B8 U@0.05": 0.868,
+        "Best other U@0.05": 0.801,
+        "B8 margin@0.05": 0.068,
+        "B8 U@0.1": 0.872,
+        "Best other U@0.1": 0.817,
+        "B8 margin@0.1": 0.055
+      },
+      {
+        "alpha": 0.9,
+        "tau": 0.6,
+        "U_min": 0.54,
+        "B8 U@0.05": 0.882,
+        "Best other U@0.05": 0.816,
+        "B8 margin@0.05": 0.066,
+        "B8 U@0.1": 0.885,
+        "Best other U@0.1": 0.832,
+        "B8 margin@0.1": 0.054
+      },
+      {
+        "alpha": 0.9,
+        "tau": 0.7,
+        "U_min": 0.63,
+        "B8 U@0.05": 0.895,
+        "Best other U@0.05": 0.831,
+        "B8 margin@0.05": 0.065,
+        "B8 U@0.1": 0.899,
+        "Best other U@0.1": 0.847,
+        "B8 margin@0.1": 0.052
+      }
+    ],
+    "b8_best_in": 12,
+    "settings": 12
+  },
+  "tasks": {
+    "rows": [
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "attack behavior",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.933
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "indicator analysis",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.967
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "attack mapping",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 1.0
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "affected systems",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.758
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "timeline",
+        "Queries": 60,
+        "Answered (task-sufficient)": 0.667,
+        "Abstain": 0.333,
+        "Mean utility": 0.6
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "account activity",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.738
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "infra correlation",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.84
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "incident summary",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.95
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "campaign comparison",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.9
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Task": "final assessment",
+        "Queries": 60,
+        "Answered (task-sufficient)": 0.483,
+        "Abstain": 0.517,
+        "Mean utility": 0.463
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "attack behavior",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.933
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "indicator analysis",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.856
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "attack mapping",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 1.0
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "affected systems",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.737
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "timeline",
+        "Queries": 60,
+        "Answered (task-sufficient)": 0.667,
+        "Abstain": 0.333,
+        "Mean utility": 0.6
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "account activity",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.837
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "infra correlation",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.84
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "incident summary",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.833
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "campaign comparison",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 1.0
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Task": "final assessment",
+        "Queries": 60,
+        "Answered (task-sufficient)": 0.0,
+        "Abstain": 1.0,
+        "Mean utility": 0.0
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "attack behavior",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.933
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "indicator analysis",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.967
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "attack mapping",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 1.0
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "affected systems",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.771
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "timeline",
+        "Queries": 60,
+        "Answered (task-sufficient)": 0.667,
+        "Abstain": 0.333,
+        "Mean utility": 0.6
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "account activity",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.788
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "infra correlation",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.84
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "incident summary",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.95
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "campaign comparison",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.9
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Task": "final assessment",
+        "Queries": 60,
+        "Answered (task-sufficient)": 1.0,
+        "Abstain": 0.0,
+        "Mean utility": 0.891
+      }
+    ]
+  },
+  "scope": {
+    "rows": [
+      {
+        "Method": "B3 Pseudonymization",
+        "Ledger scope": "none",
+        "Utility": 0.917,
+        "Abstain": 0.0,
+        "P@1, one 30-query investigation": 0.983,
+        "Identified, one investigation": 0.967,
+        "P@1, 3 linked incidents": 1.0,
+        "Identified, 3 linked incidents": 1.0
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Ledger scope": "none",
+        "Utility": 0.764,
+        "Abstain": 0.133,
+        "P@1, one 30-query investigation": 0.048,
+        "Identified, one investigation": 0.0,
+        "P@1, 3 linked incidents": 0.251,
+        "Identified, 3 linked incidents": 0.0
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Ledger scope": "sequence (paper)",
+        "Utility": 0.864,
+        "Abstain": 0.033,
+        "P@1, one 30-query investigation": 0.293,
+        "Identified, one investigation": 0.033,
+        "P@1, 3 linked incidents": 0.568,
+        "Identified, 3 linked incidents": 0.35
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Ledger scope": "incident",
+        "Utility": 0.854,
+        "Abstain": 0.033,
+        "P@1, one 30-query investigation": 0.128,
+        "Identified, one investigation": 0.0,
+        "P@1, 3 linked incidents": 0.196,
+        "Identified, 3 linked incidents": 0.05
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Ledger scope": "organisation",
+        "Utility": 0.853,
+        "Abstain": 0.033,
+        "P@1, one 30-query investigation": 0.123,
+        "Identified, one investigation": 0.0,
+        "P@1, 3 linked incidents": 0.132,
+        "Identified, 3 linked incidents": 0.0
+      }
+    ]
+  },
+  "cv": {
+    "rows": [
+      {
+        "Method": "B3 Pseudonymization",
+        "Incidents": 98,
+        "Budgets chosen": "-/-/-/-/-",
+        "Utility": 0.917,
+        "Utility 95% CI": "[0.917, 0.917]",
+        "P@1": 0.387,
+        "P@1 95% CI": "[0.383, 0.391]",
+        "Identified (A4)": 0.333,
+        "dU (B8-X) [CI]": "-0.051 [-0.053, -0.050]",
+        "Cohen dz (U)": -7.29,
+        "dP@1 (B8-X) [CI]": "-0.311 [-0.316, -0.306]"
+      },
+      {
+        "Method": "B5 History, fixed ladder",
+        "Incidents": 98,
+        "Budgets chosen": "0.7/0.7/0.7/0.7/0.7",
+        "Utility": 0.821,
+        "Utility 95% CI": "[0.817, 0.825]",
+        "P@1": 0.073,
+        "P@1 95% CI": "[0.070, 0.076]",
+        "Identified (A4)": 0.0,
+        "dU (B8-X) [CI]": "+0.045 [+0.042, +0.047]",
+        "Cohen dz (U)": 3.26,
+        "dP@1 (B8-X) [CI]": "+0.003 [+0.002, +0.005]"
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "Incidents": 98,
+        "Budgets chosen": "0.2/0.2/0.2/0.2/0.2",
+        "Utility": 0.764,
+        "Utility 95% CI": "[0.763, 0.764]",
+        "P@1": 0.027,
+        "P@1 95% CI": "[0.025, 0.030]",
+        "Identified (A4)": 0.0,
+        "dU (B8-X) [CI]": "+0.102 [+0.101, +0.104]",
+        "Cohen dz (U)": 13.84,
+        "dP@1 (B8-X) [CI]": "+0.049 [+0.045, +0.053]"
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "Incidents": 98,
+        "Budgets chosen": "0.7/0.7/0.7/0.7/0.7",
+        "Utility": 0.866,
+        "Utility 95% CI": "[0.864, 0.867]",
+        "P@1": 0.076,
+        "P@1 95% CI": "[0.074, 0.079]",
+        "Identified (A4)": 0.0,
+        "dU (B8-X) [CI]": "-",
+        "Cohen dz (U)": "-",
+        "dP@1 (B8-X) [CI]": "-"
+      }
+    ],
+    "matched": [
+      {
+        "Method": "B5 History, fixed ladder",
+        "U at P@1<=0.02": 0.775,
+        "U at P@1<=0.05": 0.804,
+        "U at P@1<=0.1": 0.821,
+        "U at P@1<=0.2": 0.87
+      },
+      {
+        "Method": "B6 Task-conditioned, no history",
+        "U at P@1<=0.02": 0.741,
+        "U at P@1<=0.05": 0.764,
+        "U at P@1<=0.1": 0.764,
+        "U at P@1<=0.2": 0.861
+      },
+      {
+        "Method": "B8 CTI-SAFE",
+        "U at P@1<=0.02": 0.847,
+        "U at P@1<=0.05": 0.859,
+        "U at P@1<=0.1": 0.866,
+        "U at P@1<=0.2": 0.887
+      },
+      {
+        "Method": "B12 CAMP-style cumulative trigger",
+        "U at P@1<=0.02": 0.803,
+        "U at P@1<=0.05": 0.803,
+        "U at P@1<=0.1": 0.81,
+        "U at P@1<=0.2": 0.81
+      },
+      {
+        "Method": "B13 PlanTwin-style additive budget",
+        "U at P@1<=0.02": 0.827,
+        "U at P@1<=0.05": 0.851,
+        "U at P@1<=0.1": 0.851,
+        "U at P@1<=0.2": 0.87
+      }
+    ],
+    "sector": [
+      {
+        "Held-out sector": "energy",
+        "Incidents": 30,
+        "B3 U": 0.917,
+        "B3 P@1": 0.383,
+        "B3 identified": 0.333,
+        "B6 U": 0.763,
+        "B6 P@1": 0.025,
+        "B6 identified": 0.0,
+        "B8 U": 0.867,
+        "B8 P@1": 0.079,
+        "B8 identified": 0.0
+      },
+      {
+        "Held-out sector": "finance",
+        "Incidents": 28,
+        "B3 U": 0.917,
+        "B3 P@1": 0.385,
+        "B3 identified": 0.333,
+        "B6 U": 0.764,
+        "B6 P@1": 0.032,
+        "B6 identified": 0.0,
+        "B8 U": 0.866,
+        "B8 P@1": 0.074,
+        "B8 identified": 0.0
+      },
+      {
+        "Held-out sector": "healthcare",
+        "Incidents": 19,
+        "B3 U": 0.917,
+        "B3 P@1": 0.396,
+        "B3 identified": 0.333,
+        "B6 U": 0.764,
+        "B6 P@1": 0.029,
+        "B6 identified": 0.0,
+        "B8 U": 0.865,
+        "B8 P@1": 0.075,
+        "B8 identified": 0.0
+      },
+      {
+        "Held-out sector": "technology",
+        "Incidents": 21,
+        "B3 U": 0.917,
+        "B3 P@1": 0.389,
+        "B3 identified": 0.333,
+        "B6 U": 0.764,
+        "B6 P@1": 0.025,
+        "B6 identified": 0.0,
+        "B8 U": 0.864,
+        "B8 P@1": 0.076,
+        "B8 identified": 0.0
+      }
+    ]
+  },
+  "security": {
+    "rows": [
+      {
+        "Threat": "Tampering",
+        "Scenario": "flip one ciphertext byte",
+        "Defended": "yes",
+        "Note": ""
+      },
+      {
+        "Threat": "Deletion",
+        "Scenario": "remove a middle record (chain left as is)",
+        "Defended": "yes",
+        "Note": ""
+      },
+      {
+        "Threat": "Deletion",
+        "Scenario": "remove a middle record and recompute the chain",
+        "Defended": "yes",
+        "Note": "positional associated data"
+      },
+      {
+        "Threat": "Reordering",
+        "Scenario": "swap two records and recompute the chain",
+        "Defended": "yes",
+        "Note": ""
+      },
+      {
+        "Threat": "Replay",
+        "Scenario": "append a copy of an old record and recompute the chain",
+        "Defended": "yes",
+        "Note": ""
+      },
+      {
+        "Threat": "Splicing",
+        "Scenario": "move a record from incident A to incident B",
+        "Defended": "yes",
+        "Note": "token in associated data"
+      },
+      {
+        "Threat": "Rollback",
+        "Scenario": "truncate the newest record, no external anchor",
+        "Defended": "NO",
+        "Note": "an internally consistent prefix: undetectable by the chain alone"
+      },
+      {
+        "Threat": "Rollback",
+        "Scenario": "truncate the newest record, external anchor checked",
+        "Defended": "yes",
+        "Note": "anchor kept by an audit service"
+      },
+      {
+        "Threat": "Key compromise (write)",
+        "Scenario": "thief of the ledger key rolls back and forges an anchor",
+        "Defended": "yes",
+        "Note": "anchor MAC uses a separate key"
+      },
+      {
+        "Threat": "Concurrency",
+        "Scenario": "two queries decided on the same history both try to append",
+        "Defended": "yes",
+        "Note": "second decision must be recomputed"
+      },
+      {
+        "Threat": "Restart",
+        "Scenario": "save, restart, reload and verify",
+        "Defended": "yes",
+        "Note": "history identical"
+      },
+      {
+        "Threat": "Corrupted state",
+        "Scenario": "one character of the stored file changed",
+        "Defended": "yes",
+        "Note": "gateway fails closed"
+      },
+      {
+        "Threat": "Key rotation",
+        "Scenario": "re-encrypt under a new key; old key can no longer read",
+        "Defended": "yes",
+        "Note": ""
+      },
+      {
+        "Threat": "Theft without key",
+        "Scenario": "copy of the ledger read with a guessed key",
+        "Defended": "yes",
+        "Note": "ciphertext only; tokens hide incident names"
+      },
+      {
+        "Threat": "Concurrency (measured)",
+        "Scenario": "two pending queries decided on the same history (all pairs, test): 526 of 9540 would exceed the budget if both were sent",
+        "Defended": "yes",
+        "Note": "prevented by the stale-history check"
+      }
+    ],
+    "races": 9540,
+    "race_breaks": 526
+  },
+  "universes": {
+    "rows": [
+      {
+        "Universe": "200 orgs",
+        "|S_0|": 200,
+        "Method": "B3 Pseudonymization",
+        "Budget": "-",
+        "Utility": 0.917,
+        "P@1": 0.438,
+        "Identified (A4)": 0.333,
+        "Floor violated": "-",
+        "U at P@1<=0.05": "-"
+      },
+      {
+        "Universe": "200 orgs",
+        "|S_0|": 200,
+        "Method": "B5 History, fixed ladder",
+        "Budget": 0.6,
+        "Utility": 0.791,
+        "P@1": 0.064,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.775
+      },
+      {
+        "Universe": "200 orgs",
+        "|S_0|": 200,
+        "Method": "B6 Task-conditioned, no history",
+        "Budget": 0.2,
+        "Utility": 0.751,
+        "P@1": 0.019,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.751
+      },
+      {
+        "Universe": "200 orgs",
+        "|S_0|": 200,
+        "Method": "B8 CTI-SAFE",
+        "Budget": 0.6,
+        "Utility": 0.854,
+        "P@1": 0.067,
+        "Identified (A4)": 0.0,
+        "Floor violated": 0.0,
+        "U at P@1<=0.05": 0.847
+      },
+      {
+        "Universe": "400 orgs, correlated",
+        "|S_0|": 400,
+        "Method": "B3 Pseudonymization",
+        "Budget": "-",
+        "Utility": 0.917,
+        "P@1": 0.387,
+        "Identified (A4)": 0.333,
+        "Floor violated": "-",
+        "U at P@1<=0.05": "-"
+      },
+      {
+        "Universe": "400 orgs, correlated",
+        "|S_0|": 400,
+        "Method": "B5 History, fixed ladder",
+        "Budget": 0.8,
+        "Utility": 0.854,
+        "P@1": 0.095,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.819
+      },
+      {
+        "Universe": "400 orgs, correlated",
+        "|S_0|": 400,
+        "Method": "B6 Task-conditioned, no history",
+        "Budget": 0.3,
+        "Utility": 0.862,
+        "P@1": 0.139,
+        "Identified (A4)": 0.017,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.76
+      },
+      {
+        "Universe": "400 orgs, correlated",
+        "|S_0|": 400,
+        "Method": "B8 CTI-SAFE",
+        "Budget": 0.8,
+        "Utility": 0.877,
+        "P@1": 0.099,
+        "Identified (A4)": 0.0,
+        "Floor violated": 0.0,
+        "U at P@1<=0.05": 0.869
+      },
+      {
+        "Universe": "800 orgs",
+        "|S_0|": 800,
+        "Method": "B3 Pseudonymization",
+        "Budget": "-",
+        "Utility": 0.917,
+        "P@1": 0.361,
+        "Identified (A4)": 0.333,
+        "Floor violated": "-",
+        "U at P@1<=0.05": "-"
+      },
+      {
+        "Universe": "800 orgs",
+        "|S_0|": 800,
+        "Method": "B5 History, fixed ladder",
+        "Budget": 0.8,
+        "Utility": 0.858,
+        "P@1": 0.089,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.816
+      },
+      {
+        "Universe": "800 orgs",
+        "|S_0|": 800,
+        "Method": "B6 Task-conditioned, no history",
+        "Budget": 0.2,
+        "Utility": 0.78,
+        "P@1": 0.025,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.78
+      },
+      {
+        "Universe": "800 orgs",
+        "|S_0|": 800,
+        "Method": "B8 CTI-SAFE",
+        "Budget": 0.8,
+        "Utility": 0.88,
+        "P@1": 0.091,
+        "Identified (A4)": 0.0,
+        "Floor violated": 0.0,
+        "U at P@1<=0.05": 0.863
+      },
+      {
+        "Universe": "1600 orgs",
+        "|S_0|": 1600,
+        "Method": "B3 Pseudonymization",
+        "Budget": "-",
+        "Utility": 0.917,
+        "P@1": 0.346,
+        "Identified (A4)": 0.333,
+        "Floor violated": "-",
+        "U at P@1<=0.05": "-"
+      },
+      {
+        "Universe": "1600 orgs",
+        "|S_0|": 1600,
+        "Method": "B5 History, fixed ladder",
+        "Budget": 0.9,
+        "Utility": 0.881,
+        "P@1": 0.091,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.847
+      },
+      {
+        "Universe": "1600 orgs",
+        "|S_0|": 1600,
+        "Method": "B6 Task-conditioned, no history",
+        "Budget": 0.2,
+        "Utility": 0.86,
+        "P@1": 0.033,
+        "Identified (A4)": 0.0,
+        "Floor violated": "-",
+        "U at P@1<=0.05": 0.86
+      },
+      {
+        "Universe": "1600 orgs",
+        "|S_0|": 1600,
+        "Method": "B8 CTI-SAFE",
+        "Budget": 0.9,
+        "Utility": 0.891,
+        "P@1": 0.091,
+        "Identified (A4)": 0.0,
+        "Floor violated": 0.0,
+        "U at P@1<=0.05": 0.877
+      }
+    ]
+  }
+}

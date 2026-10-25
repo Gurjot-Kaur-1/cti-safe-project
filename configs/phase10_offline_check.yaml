@@ -1,0 +1,30 @@
+# Phase 10 dry run: pilot benchmark + the offline stand-in. Proves the LLM code path works
+# end to end without any model or network. Its numbers are NOT LLM results.
+name: phase10_offline_check
+description: Phase 10 code-path check on the pilot with the OFFLINE stand-in (no LLM, no network)
+seed: 13
+runs_dir: experiments/runs
+pipeline:
+  smah_dir: data/raw/SMAH-CTI
+  pilot_file: data/pilot.json
+  benchmark:
+    reports: pilot
+    out_dir: data/benchmark
+    n_orgs: 400
+    disclosure_rate: 0.4
+    min_single_clue: 5
+    min_moderate: 2
+    min_low: 10
+    max_attempts: 500
+  evaluation:
+    train_split: train     # E2 is trained here
+    tune_split: train      # budgets are chosen here (pilot has no test reports)
+    eval_split: dev        # results are reported here
+    budgets: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    e2_thresholds: [0.1, 0.2, 0.3, 0.5]
+    target_p1: 0.10        # tuning rule: best utility with mean victim P@1 <= 0.10
+    llm:
+      default: {backend: offline, model: offline-sim}
+      cache_dir: experiments/llm_cache_offline
+      workers: 1
+      methods: [B1, B3, B6, B8, B9, B10]

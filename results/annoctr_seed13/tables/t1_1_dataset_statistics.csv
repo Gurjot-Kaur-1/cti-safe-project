@@ -1,0 +1,5 @@
+Split,Reports,Sentences,Relevant,Relevant (%),Entities,With technique
+train,70,7570,3454,45.6,4718,1462
+dev,16,1550,640,41.3,940,334
+test,34,3059,1535,50.2,2043,742
+total,120,12179,5629,46.2,7701,2538

@@ -1,0 +1,31 @@
+# Second dataset: the full CTI-SAFE evaluation (Phases 1-9) on AnnoCTR.
+# Same benchmark design and protocol as phase9_full.yaml; only the CTI corpus changes.
+# Data: git clone https://github.com/boschresearch/anno-ctr-lrec-coling-2024.git data/raw/AnnoCTR
+name: annoctr_full
+description: Full evaluation on AnnoCTR (second dataset), tuned on dev, reported once on test
+seed: 13
+runs_dir: experiments/runs
+pipeline:
+  dataset: annoctr
+  data_dir: data/raw/AnnoCTR
+  pilot_file: data/pilot_annoctr.json
+  attack_bundles:
+    - data/raw/enterprise-attack-20.0.json
+    - data/raw/ics-attack-20.0.json
+    - data/raw/mobile-attack-20.0.json
+  benchmark:
+    reports: all
+    out_dir: data/benchmark_annoctr
+    n_orgs: 400
+    disclosure_rate: 0.4
+    min_single_clue: 5
+    min_moderate: 2
+    min_low: 10
+    max_attempts: 500
+  evaluation:
+    train_split: train
+    tune_split: dev
+    eval_split: test
+    budgets: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    e2_thresholds: [0.1, 0.2, 0.3, 0.5]
+    target_p1: 0.10

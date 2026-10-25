@@ -1,0 +1,13 @@
+# CTI-SAFE requirements (Python 3.12-3.13). Install with: pip install -r requirements.txt
+pydantic>=2.7
+pyyaml>=6.0
+numpy>=1.26
+matplotlib>=3.8   # paper figures
+scikit-learn>=1.4 # ATT&CK classifier, E2, ROC
+cryptography>=42.0 # protected ledger (AES-GCM)
+pytest>=8.2
+
+# Phase 10, baseline B9 only (optional; Phase 10 skips B9 if missing):
+#   pip install presidio-analyzer presidio-anonymizer
+#   python -m spacy download en_core_web_lg
+# The LLM client uses only the Python standard library (no openai/anthropic package needed).

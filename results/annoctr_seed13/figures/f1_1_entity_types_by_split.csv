@@ -1,0 +1,13 @@
+entity_type,split,entities,share_pct
+Action,train,1958,41.501
+Action,dev,451,47.979
+Action,test,981,48.018
+Infrastructure_Indicator,train,1188,25.18
+Infrastructure_Indicator,dev,145,15.426
+Infrastructure_Indicator,test,376,18.404
+MalwareTool,train,1171,24.82
+MalwareTool,dev,245,26.064
+MalwareTool,test,473,23.152
+ThreatActor,train,401,8.499
+ThreatActor,dev,99,10.532
+ThreatActor,test,213,10.426

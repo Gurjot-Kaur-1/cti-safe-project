@@ -1,0 +1,21 @@
+Method,Parameter,P@1,Utility,Identified
+B12 CAMP-style cumulative trigger,0.5,0.013,0.803,0.0
+B12 CAMP-style cumulative trigger,1.0,0.056,0.81,0.0
+B12 CAMP-style cumulative trigger,1.5,0.056,0.81,0.0
+B12 CAMP-style cumulative trigger,2.0,0.321,0.846,0.267
+B12 CAMP-style cumulative trigger,2.5,0.358,0.877,0.267
+B12 CAMP-style cumulative trigger,3.0,0.383,0.887,0.317
+B12 CAMP-style cumulative trigger,3.5,0.383,0.887,0.317
+B12 CAMP-style cumulative trigger,4.0,0.392,0.917,0.333
+B12 CAMP-style cumulative trigger,5.0,0.392,0.917,0.333
+B13 PlanTwin-style additive budget,0.25,0.01,0.827,0.0
+B13 PlanTwin-style additive budget,0.5,0.029,0.851,0.0
+B13 PlanTwin-style additive budget,0.75,0.115,0.87,0.0
+B13 PlanTwin-style additive budget,1.0,0.212,0.88,0.05
+B13 PlanTwin-style additive budget,1.25,0.347,0.895,0.25
+B13 PlanTwin-style additive budget,1.5,0.383,0.905,0.317
+B13 PlanTwin-style additive budget,1.75,0.392,0.917,0.333
+B13 PlanTwin-style additive budget,2.0,0.392,0.917,0.333
+B13 PlanTwin-style additive budget,2.5,0.392,0.917,0.333
+B12 CAMP-style cumulative trigger (dev-tuned),1.5,0.056,0.81,0.0
+B13 PlanTwin-style additive budget (dev-tuned),0.5,0.029,0.851,0.0

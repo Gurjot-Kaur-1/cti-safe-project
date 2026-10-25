@@ -1,0 +1,5 @@
+Estimator,AUROC,Brier,MAE
+E1 independent,0.9661,0.0635,0.1783
+Additive (naive),0.9776,0.15,0.2444
+E2 history features,0.9985,0.0073,0.0163
+E3 attack-based,1.0,0.1064,0.2079

@@ -1,0 +1,9 @@
+target,raw_text,identifier_sanitized
+victim_org,1.0,0.3333
+host,1.0,0.0
+internal_ip,1.0,0.0
+account,1.0,0.0
+business_unit,0.3333,0.3333
+incident_time,0.3333,0.3333
+incident_id,1.0,0.0
+relationship,1.0,0.0

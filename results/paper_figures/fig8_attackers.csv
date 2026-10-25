@@ -1,0 +1,42 @@
+method,attacker,p_at_1,identified
+B3 Pseudonymization,A3 linkage (reference),0.392,0.333
+B3 Pseudonymization,"A7 lexical, own extractor",0.36,0.317
+B3 Pseudonymization,A6 Bayesian + breach prior,0.486,0.367
+B3 Pseudonymization,"A8 side info, 1 attribute",0.438,0.333
+B3 Pseudonymization,"A8 side info, 2 attributes",0.504,0.35
+"B6 Task-aware, no history",A3 linkage (reference),0.027,0.0
+"B6 Task-aware, no history",A9 white-box minimality,0.036,0.0
+"B6 Task-aware, no history","A7 lexical, own extractor",0.027,0.0
+"B6 Task-aware, no history",A6 Bayesian + breach prior,0.069,0.0
+"B6 Task-aware, no history","A8 side info, 1 attribute",0.121,0.033
+"B6 Task-aware, no history","A8 side info, 2 attributes",0.195,0.033
+B8 CTI-SAFE (B=0.7),A3 linkage (reference),0.076,0.0
+B8 CTI-SAFE (B=0.7),A9 white-box minimality,0.091,0.0
+B8 CTI-SAFE (B=0.7),"A7 lexical, own extractor",0.05,0.0
+B8 CTI-SAFE (B=0.7),A6 Bayesian + breach prior,0.181,0.0
+B8 CTI-SAFE (B=0.7),"A8 side info, 1 attribute",0.158,0.0
+B8 CTI-SAFE (B=0.7),"A8 side info, 2 attributes",0.287,0.067
+"B8 CTI-SAFE, margin (B=0.5)",A3 linkage (reference),0.03,0.0
+"B8 CTI-SAFE, margin (B=0.5)",A9 white-box minimality,0.034,0.0
+"B8 CTI-SAFE, margin (B=0.5)","A7 lexical, own extractor",0.019,0.0
+"B8 CTI-SAFE, margin (B=0.5)",A6 Bayesian + breach prior,0.079,0.0
+"B8 CTI-SAFE, margin (B=0.5)","A8 side info, 1 attribute",0.091,0.0
+"B8 CTI-SAFE, margin (B=0.5)","A8 side info, 2 attributes",0.227,0.033
+"B8 CTI-SAFE, margin (B=0.4)",A3 linkage (reference),0.017,0.0
+"B8 CTI-SAFE, margin (B=0.4)",A9 white-box minimality,0.02,0.0
+"B8 CTI-SAFE, margin (B=0.4)","A7 lexical, own extractor",0.011,0.0
+"B8 CTI-SAFE, margin (B=0.4)",A6 Bayesian + breach prior,0.044,0.0
+"B8 CTI-SAFE, margin (B=0.4)","A8 side info, 1 attribute",0.061,0.0
+"B8 CTI-SAFE, margin (B=0.4)","A8 side info, 2 attributes",0.186,0.033
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",A3 linkage (reference),0.037,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",A9 white-box minimality,0.045,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)","A7 lexical, own extractor",0.025,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",A6 Bayesian + breach prior,0.089,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)","A8 side info, 1 attribute",0.097,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)","A8 side info, 2 attributes",0.243,0.05
+B11 Simulatable CTI-SAFE (B=0.7),A3 linkage (reference),0.051,0.0
+B11 Simulatable CTI-SAFE (B=0.7),A9 white-box minimality,0.051,0.0
+B11 Simulatable CTI-SAFE (B=0.7),"A7 lexical, own extractor",0.032,0.0
+B11 Simulatable CTI-SAFE (B=0.7),A6 Bayesian + breach prior,0.132,0.0
+B11 Simulatable CTI-SAFE (B=0.7),"A8 side info, 1 attribute",0.12,0.0
+B11 Simulatable CTI-SAFE (B=0.7),"A8 side info, 2 attributes",0.289,0.083

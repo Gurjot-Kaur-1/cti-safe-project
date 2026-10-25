@@ -1,0 +1,10 @@
+Feature,Coefficient
+industry_exact,1.306
+industry_sector,-1.586
+region_country,1.679
+region_continent,-0.872
+size,0.029
+bu_name,-0.729
+bu_function,-0.745
+time_month,3.5
+n_informative,2.581

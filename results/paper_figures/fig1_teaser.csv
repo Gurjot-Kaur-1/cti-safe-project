@@ -1,0 +1,11 @@
+query,B3,B6,B8,B8_release
+1,400,400,400,pseudo
+2,52,400,52,pseudo
+3,52,400,52,orig
+4,15,159,15,pseudo
+5,2,159,15,abstain
+6,1,56,10,tc-fine-step
+7,1,56,10,pseudo
+8,1,56,10,pseudo
+9,1,20,10,redact
+10,1,20,10,tc-fine-step

@@ -1,0 +1,25 @@
+sector,country,orgs
+energy,Canada,14
+energy,France,17
+energy,Germany,22
+energy,India,18
+energy,Japan,18
+energy,the United States,14
+finance,Canada,19
+finance,France,17
+finance,Germany,14
+finance,India,25
+finance,Japan,20
+finance,the United States,13
+healthcare,Canada,11
+healthcare,France,16
+healthcare,Germany,10
+healthcare,India,19
+healthcare,Japan,20
+healthcare,the United States,16
+technology,Canada,16
+technology,France,15
+technology,Germany,11
+technology,India,24
+technology,Japan,15
+technology,the United States,16

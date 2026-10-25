@@ -1,0 +1,9 @@
+Ledger,Decision agreement,Bytes / release,Latency (ms),Victim P@1 (releases),Ledger-only P@1,Raw identifiers stored
+Full-history (B7),1.0,173.7,0.406,0.076,0.076,0
+Compact,1.0,128.2,0.346,0.076,0.076,0
+Protected compact (B8),1.0,224.2,0.537,0.076,0.076,0
+Compact without industry,0.835,122.0,0.358,0.229,0.045,0
+Compact without region,0.918,128.3,0.338,0.194,0.053,0
+Compact without size,1.0,128.3,0.373,0.076,0.063,0
+Compact without business unit,0.978,128.2,0.316,0.103,0.074,0
+Compact without incident time,1.0,128.2,0.334,0.076,0.076,0

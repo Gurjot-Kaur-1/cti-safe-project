@@ -1,0 +1,13 @@
+Method,Attacker,Victim identified,P@1,Targets recovered (of 8)
+B1 Original,A2,1.0,1.0,6.67
+B1 Original,A3,1.0,1.0,6.67
+B1 Original,A4,1.0,1.0,6.67
+B2 Redaction,A2,0.0,0.003,0.0
+B2 Redaction,A3,0.0,0.003,0.0
+B2 Redaction,A4,0.0,0.003,0.0
+B3 Pseudonymization,A2,0.083,0.253,0.75
+B3 Pseudonymization,A3,0.333,0.392,1.0
+B3 Pseudonymization,A4,0.333,0.392,1.0
+B4 Uniform generalization,A2,0.0,0.026,0.0
+B4 Uniform generalization,A3,0.0,0.026,0.0
+B4 Uniform generalization,A4,0.0,0.026,0.0

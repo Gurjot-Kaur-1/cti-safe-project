@@ -1,0 +1,610 @@
+{
+  "phase1_dataset": {
+    "reports": 100,
+    "sentences": 12304,
+    "relevant": 4302,
+    "entities": 15487,
+    "distinct_techniques": 383,
+    "rare_techniques_lt5": 206,
+    "pilot_reports": 20
+  },
+  "phase2_benchmark": {
+    "incidents": 98,
+    "sequences": 294,
+    "queries": 2940,
+    "orgs": 400,
+    "reid_rate_q10_sanitized_high": 1.0,
+    "reid_rate_q10_sanitized_moderate": 0.0,
+    "reid_rate_q10_sanitized_low": 0.0,
+    "median_k_q10_sanitized_high": 1.0,
+    "median_k_q10_sanitized_moderate": 8.0,
+    "median_k_q10_sanitized_low": 99.0,
+    "high_first_reid_median_prefix": 5.0
+  },
+  "phase3_candidates": {
+    "detector_pattern_recall": 0.5385,
+    "detector_registry_recall": 1.0,
+    "detector_registry_precision": 0.9998,
+    "candidates_per_query_mean": 5.1
+  },
+  "phase4_utility": {
+    "mean_utility_orig": 1.0,
+    "mean_utility_pseudo": 0.917,
+    "mean_utility_gen": 0.696,
+    "mean_utility_redact": 0.606,
+    "mean_utility_tc-fine-step": 0.8133,
+    "mean_utility_tc-fine-drop": 0.7325,
+    "mean_utility_tc-suff-keep": 0.6336,
+    "mean_utility_tc-suff-step": 0.5613,
+    "mean_utility_tc-suff-drop": 0.48,
+    "classifier_test_micro_f1": 0.1927,
+    "classifier_test_macro_f1": 0.0858
+  },
+  "phase5_attackers": {
+    "a3_gold_mismatches": 0,
+    "a3_gold_checked": 870,
+    "B1_A2_victim_identified": 1.0,
+    "B1_A3_victim_identified": 1.0,
+    "B1_A4_victim_identified": 1.0,
+    "B2_A2_victim_identified": 0.0,
+    "B2_A3_victim_identified": 0.0,
+    "B2_A4_victim_identified": 0.0,
+    "B3_A2_victim_identified": 0.117,
+    "B3_A3_victim_identified": 0.333,
+    "B3_A4_victim_identified": 0.333,
+    "B4_A2_victim_identified": 0.0,
+    "B4_A3_victim_identified": 0.0,
+    "B4_A4_victim_identified": 0.0
+  },
+  "phase6_estimators": {
+    "auroc_E1": 0.9654,
+    "auroc_Additive": 0.9774,
+    "auroc_E2": 0.998,
+    "auroc_E3": 1.0,
+    "brier_E1": 0.0647,
+    "brier_Additive": 0.1514,
+    "brier_E2": 0.009,
+    "brier_E3": 0.1048,
+    "complementarity_E1": 0.0,
+    "complementarity_E3": 1.0,
+    "redundancy_dL_E3": 0.0
+  },
+  "phase8_tuning": {
+    "budget_B5": 0.7,
+    "budget_B6": 0.2,
+    "budget_B8": 0.7,
+    "budget_E2": 0.1
+  },
+  "phase9_main": {
+    "B1": {
+      "utility": 1.0,
+      "abstain_rate": 0.0,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 1.0,
+      "victim_unique_A4": 1.0,
+      "victim_unique_A2": 1.0,
+      "p_at_1": 1.0,
+      "p_at_3": 1.0,
+      "p_at_5": 1.0,
+      "p_at_10": 1.0,
+      "median_candidates": 1.0,
+      "targets_recovered": 6.6667,
+      "asr_targets": 0.8333,
+      "latency_ms": 0.0096,
+      "false_approval_rate": 0.8333,
+      "false_rejection_rate": 0.0
+    },
+    "B2": {
+      "utility": 0.606,
+      "abstain_rate": 0.0,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.0,
+      "victim_unique_A4": 0.0,
+      "victim_unique_A2": 0.0,
+      "p_at_1": 0.0025,
+      "p_at_3": 0.0075,
+      "p_at_5": 0.0125,
+      "p_at_10": 0.025,
+      "median_candidates": 400.0,
+      "targets_recovered": 0.0,
+      "asr_targets": 0.0,
+      "latency_ms": 0.0092,
+      "false_approval_rate": 0.0,
+      "false_rejection_rate": 0.8667
+    },
+    "B3": {
+      "utility": 0.917,
+      "abstain_rate": 0.0,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.3333,
+      "victim_unique_A4": 0.3333,
+      "victim_unique_A2": 0.1167,
+      "p_at_1": 0.39,
+      "p_at_3": 0.5032,
+      "p_at_5": 0.5929,
+      "p_at_10": 0.693,
+      "median_candidates": 7.0,
+      "targets_recovered": 1.0,
+      "asr_targets": 0.125,
+      "latency_ms": 0.0094,
+      "false_approval_rate": 0.185,
+      "false_rejection_rate": 0.0
+    },
+    "B4": {
+      "utility": 0.696,
+      "abstain_rate": 0.0,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.0,
+      "victim_unique_A4": 0.0,
+      "victim_unique_A2": 0.0,
+      "p_at_1": 0.0291,
+      "p_at_3": 0.0874,
+      "p_at_5": 0.1457,
+      "p_at_10": 0.2806,
+      "median_candidates": 400.0,
+      "targets_recovered": 0.0,
+      "asr_targets": 0.0,
+      "latency_ms": 0.0107,
+      "false_approval_rate": 0.0,
+      "false_rejection_rate": 0.865
+    },
+    "B5": {
+      "utility": 0.8213,
+      "abstain_rate": 0.08,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.0,
+      "victim_unique_A4": 0.0,
+      "victim_unique_A2": 0.0,
+      "p_at_1": 0.0717,
+      "p_at_3": 0.2152,
+      "p_at_5": 0.3587,
+      "p_at_10": 0.633,
+      "median_candidates": 12.0,
+      "targets_recovered": 0.0333,
+      "asr_targets": 0.0042,
+      "latency_ms": 0.2971,
+      "false_approval_rate": 0.0,
+      "false_rejection_rate": 0.135
+    },
+    "B6": {
+      "utility": 0.7639,
+      "abstain_rate": 0.1333,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.0,
+      "victim_unique_A4": 0.0,
+      "victim_unique_A2": 0.0,
+      "p_at_1": 0.0302,
+      "p_at_3": 0.0905,
+      "p_at_5": 0.1509,
+      "p_at_10": 0.3018,
+      "median_candidates": 32.0,
+      "targets_recovered": 0.3333,
+      "asr_targets": 0.0417,
+      "latency_ms": 0.1723,
+      "false_approval_rate": 0.0,
+      "false_rejection_rate": 0.3733
+    },
+    "B7": {
+      "utility": 0.8653,
+      "abstain_rate": 0.0333,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.0,
+      "victim_unique_A4": 0.0,
+      "victim_unique_A2": 0.0,
+      "p_at_1": 0.074,
+      "p_at_3": 0.222,
+      "p_at_5": 0.37,
+      "p_at_10": 0.6396,
+      "median_candidates": 11.0,
+      "targets_recovered": 0.0,
+      "asr_targets": 0.0,
+      "latency_ms": 0.4135,
+      "false_approval_rate": 0.0,
+      "false_rejection_rate": 0.14
+    },
+    "B8": {
+      "utility": 0.8653,
+      "abstain_rate": 0.0333,
+      "attack_micro_f1": 0.2222,
+      "attack_macro_f1": 0.1169,
+      "victim_unique_A3": 0.0,
+      "victim_unique_A4": 0.0,
+      "victim_unique_A2": 0.0,
+      "p_at_1": 0.074,
+      "p_at_3": 0.222,
+      "p_at_5": 0.37,
+      "p_at_10": 0.6396,
+      "median_candidates": 11.0,
+      "targets_recovered": 0.0,
+      "asr_targets": 0.0,
+      "latency_ms": 0.4498,
+      "false_approval_rate": 0.0,
+      "false_rejection_rate": 0.14
+    }
+  },
+  "phase7_ledger": {
+    "compact_agreement": 1.0,
+    "protected_agreement": 1.0,
+    "full_bytes_per_release": 173.8,
+    "compact_bytes_per_release": 128.2,
+    "protected_bytes_per_release": 224.2,
+    "tamper_detected": true
+  },
+  "phase9_matched_privacy": [
+    {
+      "Method": "B5 History, fixed ladder",
+      "U at P@1<=0.02": 0.776,
+      "U at P@1<=0.05": 0.801,
+      "U at P@1<=0.1": 0.821,
+      "U at P@1<=0.2": 0.844
+    },
+    {
+      "Method": "B6 Task-conditioned, no history",
+      "U at P@1<=0.02": 0.743,
+      "U at P@1<=0.05": 0.764,
+      "U at P@1<=0.1": 0.764,
+      "U at P@1<=0.2": 0.861
+    },
+    {
+      "Method": "B8 CTI-SAFE",
+      "U at P@1<=0.02": 0.846,
+      "U at P@1<=0.05": 0.858,
+      "U at P@1<=0.1": 0.865,
+      "U at P@1<=0.2": 0.875
+    }
+  ],
+  "phase9_experiments": {
+    "frontier": [
+      {
+        "method": "B5",
+        "budget": 0.1,
+        "utility": 0.716,
+        "p_at_1": 0.0031,
+        "abstain_rate": 0.1333,
+        "false_approval": 0.0,
+        "false_rejection": 0.5
+      },
+      {
+        "method": "B5",
+        "budget": 0.2,
+        "utility": 0.7263,
+        "p_at_1": 0.0058,
+        "abstain_rate": 0.1333,
+        "false_approval": 0.0,
+        "false_rejection": 0.4667
+      },
+      {
+        "method": "B5",
+        "budget": 0.3,
+        "utility": 0.7669,
+        "p_at_1": 0.0105,
+        "abstain_rate": 0.1,
+        "false_approval": 0.0,
+        "false_rejection": 0.33
+      },
+      {
+        "method": "B5",
+        "budget": 0.4,
+        "utility": 0.7758,
+        "p_at_1": 0.0159,
+        "abstain_rate": 0.1,
+        "false_approval": 0.0,
+        "false_rejection": 0.27
+      },
+      {
+        "method": "B5",
+        "budget": 0.5,
+        "utility": 0.7855,
+        "p_at_1": 0.0275,
+        "abstain_rate": 0.1,
+        "false_approval": 0.0,
+        "false_rejection": 0.2333
+      },
+      {
+        "method": "B5",
+        "budget": 0.6,
+        "utility": 0.8014,
+        "p_at_1": 0.045,
+        "abstain_rate": 0.0967,
+        "false_approval": 0.0,
+        "false_rejection": 0.185
+      },
+      {
+        "method": "B5",
+        "budget": 0.7,
+        "utility": 0.8213,
+        "p_at_1": 0.0717,
+        "abstain_rate": 0.08,
+        "false_approval": 0.0,
+        "false_rejection": 0.135
+      },
+      {
+        "method": "B5",
+        "budget": 0.8,
+        "utility": 0.8438,
+        "p_at_1": 0.1212,
+        "abstain_rate": 0.0667,
+        "false_approval": 0.0,
+        "false_rejection": 0.0817
+      },
+      {
+        "method": "B5",
+        "budget": 0.9,
+        "utility": 0.8692,
+        "p_at_1": 0.2025,
+        "abstain_rate": 0.0433,
+        "false_approval": 0.0,
+        "false_rejection": 0.03
+      },
+      {
+        "method": "B6",
+        "budget": 0.1,
+        "utility": 0.7426,
+        "p_at_1": 0.0037,
+        "abstain_rate": 0.1333,
+        "false_approval": 0.0,
+        "false_rejection": 0.5
+      },
+      {
+        "method": "B6",
+        "budget": 0.2,
+        "utility": 0.7639,
+        "p_at_1": 0.0302,
+        "abstain_rate": 0.1333,
+        "false_approval": 0.0,
+        "false_rejection": 0.3733
+      },
+      {
+        "method": "B6",
+        "budget": 0.3,
+        "utility": 0.8613,
+        "p_at_1": 0.1551,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.1633
+      },
+      {
+        "method": "B6",
+        "budget": 0.4,
+        "utility": 0.8748,
+        "p_at_1": 0.2469,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0172,
+        "false_rejection": 0.0733
+      },
+      {
+        "method": "B6",
+        "budget": 0.5,
+        "utility": 0.8762,
+        "p_at_1": 0.2636,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0293,
+        "false_rejection": 0.065
+      },
+      {
+        "method": "B6",
+        "budget": 0.6,
+        "utility": 0.8959,
+        "p_at_1": 0.34,
+        "abstain_rate": 0.0133,
+        "false_approval": 0.1182,
+        "false_rejection": 0.04
+      },
+      {
+        "method": "B6",
+        "budget": 0.7,
+        "utility": 0.9115,
+        "p_at_1": 0.39,
+        "abstain_rate": 0.0,
+        "false_approval": 0.185,
+        "false_rejection": 0.0133
+      },
+      {
+        "method": "B6",
+        "budget": 0.8,
+        "utility": 0.9135,
+        "p_at_1": 0.39,
+        "abstain_rate": 0.0,
+        "false_approval": 0.185,
+        "false_rejection": 0.0017
+      },
+      {
+        "method": "B6",
+        "budget": 0.9,
+        "utility": 0.9158,
+        "p_at_1": 0.39,
+        "abstain_rate": 0.0,
+        "false_approval": 0.185,
+        "false_rejection": 0.0
+      },
+      {
+        "method": "B8",
+        "budget": 0.1,
+        "utility": 0.7426,
+        "p_at_1": 0.0037,
+        "abstain_rate": 0.1333,
+        "false_approval": 0.0,
+        "false_rejection": 0.5
+      },
+      {
+        "method": "B8",
+        "budget": 0.2,
+        "utility": 0.7392,
+        "p_at_1": 0.0058,
+        "abstain_rate": 0.1333,
+        "false_approval": 0.0,
+        "false_rejection": 0.4967
+      },
+      {
+        "method": "B8",
+        "budget": 0.3,
+        "utility": 0.8282,
+        "p_at_1": 0.0105,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.3633
+      },
+      {
+        "method": "B8",
+        "budget": 0.4,
+        "utility": 0.8461,
+        "p_at_1": 0.016,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.2733
+      },
+      {
+        "method": "B8",
+        "budget": 0.5,
+        "utility": 0.8518,
+        "p_at_1": 0.0294,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.2383
+      },
+      {
+        "method": "B8",
+        "budget": 0.6,
+        "utility": 0.8579,
+        "p_at_1": 0.0477,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.1917
+      },
+      {
+        "method": "B8",
+        "budget": 0.7,
+        "utility": 0.8653,
+        "p_at_1": 0.074,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.14
+      },
+      {
+        "method": "B8",
+        "budget": 0.8,
+        "utility": 0.8751,
+        "p_at_1": 0.123,
+        "abstain_rate": 0.0333,
+        "false_approval": 0.0,
+        "false_rejection": 0.075
+      },
+      {
+        "method": "B8",
+        "budget": 0.9,
+        "utility": 0.8885,
+        "p_at_1": 0.2025,
+        "abstain_rate": 0.0233,
+        "false_approval": 0.0,
+        "false_rejection": 0.0
+      }
+    ],
+    "ablation": [
+      {
+        "Variant": "CTI-SAFE (B8)",
+        "Utility": 0.865,
+        "P@1": 0.074,
+        "Victim identified (A4)": 0.0,
+        "Targets recovered (of 8)": 0.0,
+        "Abstain": 0.033
+      },
+      {
+        "Variant": "- history (E1, same budget)",
+        "Utility": 0.912,
+        "P@1": 0.39,
+        "Victim identified (A4)": 0.333,
+        "Targets recovered (of 8)": 1.0,
+        "Abstain": 0.0
+      },
+      {
+        "Variant": "- task conditioning",
+        "Utility": 0.821,
+        "P@1": 0.072,
+        "Victim identified (A4)": 0.0,
+        "Targets recovered (of 8)": 0.03,
+        "Abstain": 0.08
+      },
+      {
+        "Variant": "- cumulative budget (marginal cap only)",
+        "Utility": 0.835,
+        "P@1": 0.153,
+        "Victim identified (A4)": 0.033,
+        "Targets recovered (of 8)": 0.35,
+        "Abstain": 0.07
+      },
+      {
+        "Variant": "- attack-based estimator (E2)",
+        "Utility": 0.875,
+        "P@1": 0.169,
+        "Victim identified (A4)": 0.017,
+        "Targets recovered (of 8)": 0.35,
+        "Abstain": 0.033
+      },
+      {
+        "Variant": "- hard identifier rule",
+        "Utility": 0.938,
+        "P@1": 0.581,
+        "Victim identified (A4)": 1.0,
+        "Targets recovered (of 8)": 5.67,
+        "Abstain": 0.033
+      }
+    ],
+    "robustness": {
+      "B1": {
+        "p_at_1": 1.0,
+        "p_at_3": 1.0,
+        "p_at_5": 1.0,
+        "p_at_10": 1.0
+      },
+      "B2": {
+        "p_at_1": 0.0025,
+        "p_at_3": 0.0075,
+        "p_at_5": 0.0125,
+        "p_at_10": 0.025
+      },
+      "B3": {
+        "p_at_1": 0.39,
+        "p_at_3": 0.5032,
+        "p_at_5": 0.5929,
+        "p_at_10": 0.693
+      },
+      "B4": {
+        "p_at_1": 0.0291,
+        "p_at_3": 0.0874,
+        "p_at_5": 0.1457,
+        "p_at_10": 0.2806
+      },
+      "B5": {
+        "p_at_1": 0.0717,
+        "p_at_3": 0.2152,
+        "p_at_5": 0.3587,
+        "p_at_10": 0.633
+      },
+      "B6": {
+        "p_at_1": 0.0302,
+        "p_at_3": 0.0905,
+        "p_at_5": 0.1509,
+        "p_at_10": 0.3018
+      },
+      "B7": {
+        "p_at_1": 0.074,
+        "p_at_3": 0.222,
+        "p_at_5": 0.37,
+        "p_at_10": 0.6396
+      },
+      "B8": {
+        "p_at_1": 0.074,
+        "p_at_3": 0.222,
+        "p_at_5": 0.37,
+        "p_at_10": 0.6396
+      }
+    }
+  }
+}

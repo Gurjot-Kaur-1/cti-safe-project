@@ -1,0 +1,17 @@
+Universe,|S_0|,Method,Budget,Utility,P@1,Identified (A4),Floor violated,U at P@1<=0.05
+200 orgs,200,B3 Pseudonymization,-,0.917,0.438,0.333,-,-
+200 orgs,200,"B5 History, fixed ladder",0.6,0.791,0.064,0.0,-,0.775
+200 orgs,200,"B6 Task-conditioned, no history",0.2,0.751,0.019,0.0,-,0.751
+200 orgs,200,B8 CTI-SAFE,0.6,0.854,0.067,0.0,0.0,0.847
+"400 orgs, correlated",400,B3 Pseudonymization,-,0.917,0.387,0.333,-,-
+"400 orgs, correlated",400,"B5 History, fixed ladder",0.8,0.854,0.095,0.0,-,0.819
+"400 orgs, correlated",400,"B6 Task-conditioned, no history",0.3,0.862,0.139,0.017,-,0.76
+"400 orgs, correlated",400,B8 CTI-SAFE,0.8,0.877,0.099,0.0,0.0,0.869
+800 orgs,800,B3 Pseudonymization,-,0.917,0.361,0.333,-,-
+800 orgs,800,"B5 History, fixed ladder",0.8,0.858,0.089,0.0,-,0.816
+800 orgs,800,"B6 Task-conditioned, no history",0.2,0.78,0.025,0.0,-,0.78
+800 orgs,800,B8 CTI-SAFE,0.8,0.88,0.091,0.0,0.0,0.863
+1600 orgs,1600,B3 Pseudonymization,-,0.917,0.346,0.333,-,-
+1600 orgs,1600,"B5 History, fixed ladder",0.9,0.881,0.091,0.0,-,0.847
+1600 orgs,1600,"B6 Task-conditioned, no history",0.2,0.86,0.033,0.0,-,0.86
+1600 orgs,1600,B8 CTI-SAFE,0.9,0.891,0.091,0.0,0.0,0.877

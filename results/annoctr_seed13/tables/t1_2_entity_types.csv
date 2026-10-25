@@ -1,0 +1,5 @@
+Entity type,train,dev,test,Total,Share (%)
+Action,1958,451,981,3390,44.0
+Infrastructure_Indicator,1188,145,376,1709,22.2
+MalwareTool,1171,245,473,1889,24.5
+ThreatActor,401,99,213,713,9.3

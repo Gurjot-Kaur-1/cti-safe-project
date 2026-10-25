@@ -1,0 +1,7 @@
+Evaluation set,Items,Micro-F1,Macro-F1
+SMAH-CTI dev sentences,421,0.3188,0.1582
+SMAH-CTI test sentences,841,0.1927,0.0858
+Q3 queries released as 'orig',60,0.2222,0.1169
+Q3 queries released as 'pseudo',60,0.2222,0.1169
+Q3 queries released as 'gen',60,0.2222,0.1169
+Q3 queries released as 'redact',60,0.2222,0.1169

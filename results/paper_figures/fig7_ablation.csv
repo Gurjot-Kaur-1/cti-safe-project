@@ -1,0 +1,7 @@
+variant,p_at_1,identified_pct,utility
+$-$ task conditioning,0.071,0.0,0.815
+CTI-SAFE (full),0.076,0.0,0.864
+$-$ cumulative budget,0.157,1.7000000000000002,0.85
+$-$ attack-based estimator,0.167,0.0,0.875
+$-$ history,0.392,33.300000000000004,0.911
+$-$ hard identifier rule,0.537,96.7,0.936

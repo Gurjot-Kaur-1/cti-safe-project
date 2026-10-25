@@ -1,0 +1,11 @@
+Q,Task,B6 release,B6 |S|,B8 release,B8 risk R,B8 |S|
+1,attack behavior,pseudo,400,pseudo,0.0,400
+2,indicator analysis,gen,400,pseudo,0.347,50
+3,attack mapping,orig,400,orig,0.347,50
+4,affected systems,tc-fine-drop,400,pseudo,0.675,7
+5,timeline,abstain,400,abstain,0.675,7
+6,account activity,pseudo,143,tc-fine-drop,0.675,7
+7,infra correlation,pseudo,143,pseudo,0.675,7
+8,incident summary,redact,143,pseudo,0.675,7
+9,campaign comparison,orig,49,redact,0.675,7
+10,final assessment,abstain,49,tc-fine-drop,0.675,7

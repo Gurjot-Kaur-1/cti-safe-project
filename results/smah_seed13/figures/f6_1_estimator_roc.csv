@@ -1,0 +1,157 @@
+estimator,fpr,tpr
+E1 independent,0.0,0.0
+E1 independent,0.0,0.02119
+E1 independent,0.0,0.06356
+E1 independent,0.0,0.08475
+E1 independent,0.00217,0.08475
+E1 independent,0.00398,0.08475
+E1 independent,0.00687,0.09322
+E1 independent,0.0076,0.09746
+E1 independent,0.00904,0.11864
+E1 independent,0.017,0.26695
+E1 independent,0.02424,0.32203
+E1 independent,0.02424,0.32627
+E1 independent,0.03365,0.5
+E1 independent,0.03871,0.57627
+E1 independent,0.04305,0.66102
+E1 independent,0.05029,0.77966
+E1 independent,0.05897,0.95763
+E1 independent,0.07381,0.97458
+E1 independent,0.08936,0.98305
+E1 independent,0.11035,0.99153
+E1 independent,0.11577,0.99153
+E1 independent,0.14291,0.99153
+E1 independent,0.14834,0.99153
+E1 independent,0.16389,1.0
+E1 independent,0.23987,1.0
+E1 independent,0.2974,1.0
+E1 independent,0.39255,1.0
+E1 independent,0.54414,1.0
+E1 independent,1.0,1.0
+Additive (naive),0.0,0.0
+Additive (naive),0.04486,1.0
+Additive (naive),0.0568,1.0
+Additive (naive),0.05753,1.0
+Additive (naive),0.0597,1.0
+Additive (naive),0.06042,1.0
+Additive (naive),0.06476,1.0
+Additive (naive),0.06621,1.0
+Additive (naive),0.06729,1.0
+Additive (naive),0.06874,1.0
+Additive (naive),0.06983,1.0
+Additive (naive),0.07055,1.0
+Additive (naive),0.07164,1.0
+Additive (naive),0.07525,1.0
+Additive (naive),0.0767,1.0
+Additive (naive),0.07887,1.0
+Additive (naive),0.08213,1.0
+Additive (naive),0.08285,1.0
+Additive (naive),0.08394,1.0
+Additive (naive),0.08538,1.0
+Additive (naive),0.08973,1.0
+Additive (naive),0.09407,1.0
+Additive (naive),0.09732,1.0
+Additive (naive),0.09949,1.0
+Additive (naive),0.10058,1.0
+Additive (naive),0.10384,1.0
+Additive (naive),0.10492,1.0
+Additive (naive),0.11071,1.0
+Additive (naive),0.11288,1.0
+Additive (naive),0.11433,1.0
+Additive (naive),0.1165,1.0
+Additive (naive),0.12192,1.0
+Additive (naive),0.12301,1.0
+Additive (naive),0.1288,1.0
+Additive (naive),0.13748,1.0
+Additive (naive),0.14038,1.0
+Additive (naive),0.14616,1.0
+Additive (naive),0.14906,1.0
+Additive (naive),0.15557,1.0
+Additive (naive),0.15702,1.0
+Additive (naive),0.16136,1.0
+Additive (naive),0.16425,1.0
+Additive (naive),0.17294,1.0
+Additive (naive),0.17728,1.0
+Additive (naive),0.17945,1.0
+Additive (naive),0.18379,1.0
+Additive (naive),0.18813,1.0
+Additive (naive),0.19465,1.0
+Additive (naive),0.19899,1.0
+Additive (naive),0.20767,1.0
+Additive (naive),0.21852,1.0
+Additive (naive),0.22287,1.0
+Additive (naive),0.22504,1.0
+Additive (naive),0.23372,1.0
+Additive (naive),0.23806,1.0
+Additive (naive),0.24457,1.0
+Additive (naive),0.24891,1.0
+Additive (naive),0.25326,1.0
+Additive (naive),0.25543,1.0
+Additive (naive),0.26628,1.0
+Additive (naive),0.27062,1.0
+Additive (naive),0.27496,1.0
+Additive (naive),0.29233,1.0
+Additive (naive),0.30101,1.0
+Additive (naive),0.30318,1.0
+Additive (naive),0.31187,1.0
+Additive (naive),0.31404,1.0
+Additive (naive),0.34009,1.0
+Additive (naive),0.34877,1.0
+Additive (naive),0.35094,1.0
+Additive (naive),0.36179,1.0
+Additive (naive),0.36397,1.0
+Additive (naive),0.37048,1.0
+Additive (naive),0.40521,1.0
+Additive (naive),0.43126,1.0
+Additive (naive),0.47467,1.0
+Additive (naive),0.54414,1.0
+Additive (naive),1.0,1.0
+E2 history features,0.0,0.0
+E2 history features,0.0,0.08051
+E2 history features,0.0,0.33898
+E2 history features,0.00217,0.82203
+E2 history features,0.00507,0.95763
+E2 history features,0.01592,1.0
+E2 history features,0.03763,1.0
+E2 history features,0.06657,1.0
+E2 history features,0.1534,1.0
+E2 history features,0.21852,1.0
+E2 history features,0.30535,1.0
+E2 history features,0.54414,1.0
+E2 history features,1.0,1.0
+E3 attack-based,0.0,0.0
+E3 attack-based,0.0,1.0
+E3 attack-based,0.01773,1.0
+E3 attack-based,0.02894,1.0
+E3 attack-based,0.03871,1.0
+E3 attack-based,0.05101,1.0
+E3 attack-based,0.06585,1.0
+E3 attack-based,0.08032,1.0
+E3 attack-based,0.08683,1.0
+E3 attack-based,0.1013,1.0
+E3 attack-based,0.11505,1.0
+E3 attack-based,0.11939,1.0
+E3 attack-based,0.13133,1.0
+E3 attack-based,0.13567,1.0
+E3 attack-based,0.15449,1.0
+E3 attack-based,0.16425,1.0
+E3 attack-based,0.18271,1.0
+E3 attack-based,0.18922,1.0
+E3 attack-based,0.21527,1.0
+E3 attack-based,0.22612,1.0
+E3 attack-based,0.23372,1.0
+E3 attack-based,0.2424,1.0
+E3 attack-based,0.24674,1.0
+E3 attack-based,0.25326,1.0
+E3 attack-based,0.25543,1.0
+E3 attack-based,0.27496,1.0
+E3 attack-based,0.28365,1.0
+E3 attack-based,0.28582,1.0
+E3 attack-based,0.29667,1.0
+E3 attack-based,0.29884,1.0
+E3 attack-based,0.30535,1.0
+E3 attack-based,0.35311,1.0
+E3 attack-based,0.38893,1.0
+E3 attack-based,0.44863,1.0
+E3 attack-based,0.54414,1.0
+E3 attack-based,1.0,1.0

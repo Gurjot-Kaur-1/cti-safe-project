@@ -1,0 +1,40 @@
+# Phases 1-10 on SMAH-CTI with free Groq models
+name: phase10_llm_groq
+description: Phases 1-10 on SMAH-CTI with free Groq models
+seed: 13
+runs_dir: experiments/runs
+pipeline:
+  smah_dir: data/raw/SMAH-CTI
+  pilot_file: data/pilot.json
+  benchmark:
+    reports: all
+    out_dir: data/benchmark_full
+    n_orgs: 400
+    disclosure_rate: 0.4
+    min_single_clue: 5
+    min_moderate: 2
+    min_low: 10
+    max_attempts: 500
+  evaluation:
+    train_split: train
+    tune_split: dev
+    eval_split: test
+    budgets: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    e2_thresholds: [0.1, 0.2, 0.3, 0.5]
+    target_p1: 0.10
+    llm:                       # Phase 10 with Groq's free API (key in GROQ_API_KEY)
+      default:
+        backend: openai          # Groq speaks the OpenAI chat API
+        base_url: https://api.groq.com/openai/v1
+        api_key_env: GROQ_API_KEY
+        model: llama-3.1-8b-instant    # answerer, attacker, redactor
+        temperature: 0
+        max_tokens: 300
+        min_interval_s: 4        # free tier: ~30 requests and a few thousand tokens per minute
+      judge:
+        model: llama-3.3-70b-versatile # a different, stronger model as judge
+      cache_dir: experiments/llm_cache
+      workers: 1
+      max_incidents: 5           # first try 5; then 10 or null (all 20) over several days
+      methods: [B1, B3, B6, B8, B9, B10]
+      presidio: {spacy_model: en_core_web_lg}

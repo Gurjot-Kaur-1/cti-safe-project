@@ -1,0 +1,16 @@
+position,candidate,risk,utility,hard_ok,feasible,chosen
+5,orig,0.8843,1.0,False,False,False
+5,redact,0.548,0.0,True,False,False
+5,pseudo,0.8843,0.9,True,False,False
+5,gen,0.8843,0.24,True,False,False
+5,tc-fine-drop,0.8843,0.8,True,False,False
+5,tc-suff-keep,0.8843,0.58,True,False,False
+5,tc-suff-drop,0.8843,0.48,True,False,False
+6,orig,0.7314,1.0,False,False,False
+6,redact,0.548,0.24,True,False,False
+6,pseudo,0.7314,0.84,True,False,False
+6,gen,0.548,0.48,True,True,False
+6,tc-fine-step,0.6157,0.74,True,True,True
+6,tc-fine-drop,0.548,0.64,True,True,False
+6,tc-suff-keep,0.7314,0.68,True,False,False
+6,tc-suff-step,0.6157,0.58,True,True,False

@@ -1,0 +1,7 @@
+Variant,Utility,P@1,Victim identified (A4),Targets recovered (of 8),Abstain
+CTI-SAFE (B8),0.864,0.076,0.0,0.02,0.033
+"- history (E1, same budget)",0.911,0.392,0.333,1.0,0.0
+- task conditioning,0.815,0.071,0.0,0.05,0.085
+- cumulative budget (marginal cap only),0.85,0.157,0.017,0.35,0.058
+- attack-based estimator (E2),0.875,0.167,0.0,0.33,0.033
+- hard identifier rule,0.936,0.537,0.967,5.67,0.033

@@ -1,0 +1,49 @@
+Method,Utility,Attacker,P@1,P@1 95% CI,P@5,Identified,Below floor,Victim excluded (FN)
+B3 Pseudonymization,0.917,A3 linkage (reference),0.392,"[0.385, 0.399]",0.612,0.333,0.517,0.0
+B3 Pseudonymization,0.917,A4 + naming convention,0.392,"[0.385, 0.399]",0.612,0.333,0.517,0.0
+B3 Pseudonymization,0.917,"A8 side info, 1 attribute",0.438,"[0.420, 0.458]",0.696,0.333,0.617,0.0
+B3 Pseudonymization,0.917,"A8 side info, 2 attributes",0.504,"[0.479, 0.534]",0.859,0.35,0.75,0.0
+B3 Pseudonymization,0.917,A6 Bayesian + breach prior,0.486,"[0.456, 0.523]",0.701,0.367,0.667,0.0
+B3 Pseudonymization,0.917,"A7 lexical, own extractor",0.36,"[0.337, 0.378]",0.502,0.317,0.433,0.0
+"B6 Task-aware, no history",0.764,A3 linkage (reference),0.027,"[0.022, 0.032]",0.133,0.0,0.0,0.0
+"B6 Task-aware, no history",0.764,A4 + naming convention,0.027,"[0.022, 0.032]",0.133,0.0,0.0,0.0
+"B6 Task-aware, no history",0.764,"A8 side info, 1 attribute",0.121,"[0.082, 0.170]",0.38,0.033,0.2,0.0
+"B6 Task-aware, no history",0.764,"A8 side info, 2 attributes",0.195,"[0.155, 0.239]",0.622,0.033,0.417,0.0
+"B6 Task-aware, no history",0.764,A9 white-box minimality,0.036,"[0.031, 0.040]",0.179,0.0,0.0,0.0
+"B6 Task-aware, no history",0.764,A6 Bayesian + breach prior,0.069,"[0.055, 0.086]",0.331,0.0,0.1,0.0
+"B6 Task-aware, no history",0.764,"A7 lexical, own extractor",0.027,"[0.021, 0.034]",0.136,0.0,0.0,0.0
+B8 CTI-SAFE (B=0.7),0.864,A3 linkage (reference),0.076,"[0.070, 0.082]",0.379,0.0,0.0,0.0
+B8 CTI-SAFE (B=0.7),0.864,A4 + naming convention,0.076,"[0.070, 0.082]",0.379,0.0,0.0,0.0
+B8 CTI-SAFE (B=0.7),0.864,"A8 side info, 1 attribute",0.158,"[0.128, 0.191]",0.591,0.0,0.383,0.0
+B8 CTI-SAFE (B=0.7),0.864,"A8 side info, 2 attributes",0.287,"[0.241, 0.338]",0.818,0.067,0.667,0.0
+B8 CTI-SAFE (B=0.7),0.864,A9 white-box minimality,0.091,"[0.082, 0.102]",0.432,0.0,0.083,0.0
+B8 CTI-SAFE (B=0.7),0.864,A6 Bayesian + breach prior,0.181,"[0.158, 0.208]",0.657,0.0,0.567,0.0
+B8 CTI-SAFE (B=0.7),0.864,"A7 lexical, own extractor",0.05,"[0.040, 0.061]",0.25,0.0,0.0,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,A3 linkage (reference),0.03,"[0.028, 0.031]",0.148,0.0,0.0,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,A4 + naming convention,0.03,"[0.028, 0.031]",0.148,0.0,0.0,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,"A8 side info, 1 attribute",0.091,"[0.077, 0.106]",0.416,0.0,0.667,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,"A8 side info, 2 attributes",0.227,"[0.187, 0.274]",0.795,0.033,0.967,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,A9 white-box minimality,0.034,"[0.031, 0.039]",0.171,0.0,0.1,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,A6 Bayesian + breach prior,0.079,"[0.073, 0.084]",0.393,0.0,0.667,0.0
+"B8 CTI-SAFE, margin (B=0.5)",0.852,"A7 lexical, own extractor",0.019,"[0.015, 0.024]",0.097,0.0,0.017,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,A3 linkage (reference),0.017,"[0.016, 0.017]",0.084,0.0,0.0,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,A4 + naming convention,0.017,"[0.016, 0.017]",0.084,0.0,0.0,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,"A8 side info, 1 attribute",0.061,"[0.053, 0.070]",0.305,0.0,0.733,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,"A8 side info, 2 attributes",0.186,"[0.145, 0.236]",0.689,0.033,1.0,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,A9 white-box minimality,0.02,"[0.019, 0.021]",0.1,0.0,0.167,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,A6 Bayesian + breach prior,0.044,"[0.041, 0.048]",0.221,0.0,0.783,0.0
+"B8 CTI-SAFE, margin (B=0.4)",0.848,"A7 lexical, own extractor",0.011,"[0.008, 0.014]",0.055,0.0,0.017,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,A3 linkage (reference),0.037,"[0.034, 0.040]",0.185,0.0,0.0,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,A4 + naming convention,0.037,"[0.034, 0.040]",0.185,0.0,0.0,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,"A8 side info, 1 attribute",0.097,"[0.085, 0.109]",0.458,0.0,0.167,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,"A8 side info, 2 attributes",0.243,"[0.196, 0.297]",0.801,0.05,0.65,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,A9 white-box minimality,0.045,"[0.040, 0.051]",0.226,0.0,0.033,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,A6 Bayesian + breach prior,0.089,"[0.085, 0.093]",0.445,0.0,0.0,0.0
+"B8 CTI-SAFE, prior-aware E3 (B=0.7)",0.854,"A7 lexical, own extractor",0.025,"[0.019, 0.032]",0.13,0.0,0.0,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,A3 linkage (reference),0.051,"[0.047, 0.055]",0.254,0.0,0.0,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,A4 + naming convention,0.051,"[0.047, 0.055]",0.254,0.0,0.0,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,"A8 side info, 1 attribute",0.12,"[0.100, 0.138]",0.54,0.0,0.317,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,"A8 side info, 2 attributes",0.289,"[0.239, 0.345]",0.811,0.083,0.65,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,A9 white-box minimality,0.051,"[0.047, 0.055]",0.254,0.0,0.0,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,A6 Bayesian + breach prior,0.132,"[0.115, 0.149]",0.567,0.0,0.317,0.0
+B11 Simulatable CTI-SAFE (B=0.7),0.857,"A7 lexical, own extractor",0.032,"[0.026, 0.038]",0.159,0.0,0.0,0.0
